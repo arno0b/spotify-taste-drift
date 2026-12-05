@@ -1937,5 +1937,17 @@
     "mbid": "0dc9c4bc-8bcc-42f1-9033-bec41160377f",
     "name": "Yo Yo Honey Singh",
     "status": "ok"
+  },
+  "7uMDnSZyUYNBPLhPMNuaM2": {
+    "deezer_fans": 22496,
+    "deezer_id": "71805132",
+    "fetched_at": "2026-12-05T15:02:39Z",
+    "genres": [
+      "pop"
+    ],
+    "lookup_version": 2,
+    "mbid": "94c4459d-4c35-4bc6-8bca-c75107515c1c",
+    "name": "Kenya Grace",
+    "status": "ok"
   }
 }
