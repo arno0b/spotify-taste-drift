@@ -495,6 +495,16 @@
     "name": "SEKIMANE",
     "status": "ok"
   },
+  "20SrPfIAlnd1pEIl8LwDAN": {
+    "deezer_fans": null,
+    "deezer_id": null,
+    "fetched_at": "2026-12-07T18:10:31Z",
+    "genres": [],
+    "lookup_version": 2,
+    "mbid": null,
+    "name": "shezzz",
+    "status": "not_found"
+  },
   "21mKp7DqtSNHhCAU2ugvUw": {
     "deezer_fans": 149333,
     "deezer_id": "4707030",
