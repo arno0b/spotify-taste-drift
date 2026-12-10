@@ -1556,6 +1556,16 @@
     "name": "Ariana Grande",
     "status": "ok"
   },
+  "68bqztJbjbjG36rYWZ0D5Y": {
+    "deezer_fans": null,
+    "deezer_id": null,
+    "fetched_at": "2026-12-10T21:49:26Z",
+    "genres": [],
+    "lookup_version": 2,
+    "mbid": null,
+    "name": "sincerely Lue.",
+    "status": "not_found"
+  },
   "6IRouO5mvvfcyxtPDKMYFN": {
     "deezer_fans": 244202,
     "deezer_id": "2310",
@@ -1650,6 +1660,16 @@
     "lookup_version": 2,
     "mbid": "0a7920d5-135b-4bca-885c-ebd79f0d5d9f",
     "name": "Vansire",
+    "status": "ok"
+  },
+  "6gIqKYKRmltKfkTnxhMv8V": {
+    "deezer_fans": 2944,
+    "deezer_id": "83610062",
+    "fetched_at": "2026-12-10T21:49:26Z",
+    "genres": [],
+    "lookup_version": 2,
+    "mbid": "9c17ac50-b289-4aa5-8cb6-dbd366643ffb",
+    "name": "Hasan Raheem",
     "status": "ok"
   },
   "6hIXwlI4wny3zYuB6cDBBk": {
