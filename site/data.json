@@ -3,48 +3,48 @@
     {
       "album_id": "2nLOHgzXzwFEpl62zAgCEC",
       "artist": "The Weeknd",
-      "best_rank": 8,
+      "best_rank": 7,
       "count": 2,
       "image": "https://i.scdn.co/image/ab67616d000048514ab2520c2c77a1d66b9ee21d",
       "name": "Dawn FM",
       "tracks": [
         {
           "name": "Out of Time",
-          "rank": 8
+          "rank": 7
         },
         {
           "name": "Is There Someone Else?",
-          "rank": 37
+          "rank": 39
         }
       ]
     },
     {
       "album_id": "5Gm2XKBgnlzd6qTi7LE1z2",
       "artist": "Tory Lanez",
-      "best_rank": 17,
+      "best_rank": 18,
       "count": 2,
       "image": "https://i.scdn.co/image/ab67616d000048510c5f23cbf0b1ab7e37d0dc67",
       "name": "Alone At Prom",
       "tracks": [
         {
           "name": "Ballad of a Badman",
-          "rank": 17
+          "rank": 18
         },
         {
           "name": "The Color Violet",
-          "rank": 20
+          "rank": 21
         }
       ]
     }
   ],
   "data_quality": {
     "skipped_files": [],
-    "snapshot_count": 90
+    "snapshot_count": 91
   },
-  "generated_at": "2026-12-11T22:45:44Z",
+  "generated_at": "2026-12-12T21:26:33Z",
   "genre_coverage": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "resolved": 40,
       "share": 0.8606354500529787,
       "time_range": "long_term",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "resolved": 34,
       "share": 0.7743256526348895,
       "time_range": "medium_term",
@@ -70,1051 +70,1051 @@
       ]
     },
     {
-      "date": "2026-12-11",
-      "resolved": 18,
-      "share": 0.7738636100145594,
+      "date": "2026-12-12",
+      "resolved": 16,
+      "share": 0.7633431545763655,
       "time_range": "short_term",
-      "total": 31,
+      "total": 29,
       "unidentified": [
         "Murtaza Qizilbash",
         "Faheem Abdullah",
         "GLM-RST",
-        "AP Dhillon"
+        ".diedlonely"
       ]
     }
   ],
   "genre_shift": [
     {
-      "date": "2026-12-11",
-      "delta": 0.06417376190167225,
+      "date": "2026-12-12",
+      "delta": 0.06613535053356748,
       "genre": "breakcore",
       "long_share": null,
-      "short_share": 0.06417376190167225
+      "short_share": 0.06613535053356748
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.04971556210412053,
+      "date": "2026-12-12",
+      "delta": 0.052605402499323335,
       "genre": "alternative r&b",
       "long_share": 0.044826140697450174,
-      "short_share": 0.0945417028015707
+      "short_share": 0.09743154319677351
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.04378722700288087,
+      "date": "2026-12-12",
+      "delta": -0.04359262495606586,
       "genre": "dream pop",
       "long_share": 0.05015367163598327,
-      "short_share": 0.006366444633102405
+      "short_share": 0.006561046679917408
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.03571698115741333,
+      "date": "2026-12-12",
+      "delta": -0.036917713097594326,
       "genre": "ambient",
       "long_share": 0.04151044577353651,
-      "short_share": 0.005793464616123188
+      "short_share": 0.0045927326759421854
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.034077216192663455,
+      "date": "2026-12-12",
+      "delta": 0.03625381201432293,
       "genre": "synth-pop",
       "long_share": 0.0237334518362396,
-      "short_share": 0.057810668028903056
+      "short_share": 0.05998726385056253
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.03334457439188633,
+      "date": "2026-12-12",
+      "delta": 0.034570567286820855,
       "genre": "soul",
       "long_share": 0.006764026796658823,
-      "short_share": 0.04010860118854515
+      "short_share": 0.04133459408347968
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.031711439935884884,
+      "date": "2026-12-12",
+      "delta": -0.031106616774383852,
       "genre": "indie pop",
       "long_share": 0.05149834985556716,
-      "short_share": 0.019786909919682273
+      "short_share": 0.020391733081183305
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.028321722407918224,
-      "genre": "slowcore",
-      "long_share": 0.03277823365108991,
-      "short_share": 0.004456511243171683
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.02782508250411383,
-      "genre": "shoegaze",
-      "long_share": 0.032281593747285516,
-      "short_share": 0.004456511243171683
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.027391776359888455,
+      "date": "2026-12-12",
+      "delta": 0.02879291109695648,
       "genre": "hypnagogic pop",
       "long_share": 0.018446624998448864,
-      "short_share": 0.04583840135833732
+      "short_share": 0.04723953609540534
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.027004560916160197,
+      "date": "2026-12-12",
+      "delta": -0.028185500975147722,
+      "genre": "slowcore",
+      "long_share": 0.03277823365108991,
+      "short_share": 0.0045927326759421854
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.02768886107134333,
+      "genre": "shoegaze",
+      "long_share": 0.032281593747285516,
+      "short_share": 0.0045927326759421854
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.026832013767984227,
       "genre": "ambient pop",
       "long_share": 0.032649475157510995,
-      "short_share": 0.005644914241350799
+      "short_share": 0.005817461389526768
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.025724578368606976,
-      "genre": "indie rock",
-      "long_share": 0.048609824676399085,
-      "short_share": 0.02288524630779211
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.02456697267422855,
+      "date": "2026-12-12",
+      "delta": 0.025968107411296574,
       "genre": "dance-pop",
       "long_share": 0.021271428684108768,
-      "short_share": 0.04583840135833732
+      "short_share": 0.04723953609540534
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.023240268953179488,
-      "genre": "r&b",
-      "long_share": 0.02972855039423252,
-      "short_share": 0.05296881934741201
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.016264304750303063,
-      "genre": "contemporary r&b",
-      "long_share": 0.03625886347279178,
-      "short_share": 0.05252316822309484
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.01507264289418759,
-      "genre": "art pop",
-      "long_share": 0.012854827563021629,
-      "short_share": 0.027927470457209218
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.014014551135799377,
-      "genre": "trip hop",
-      "long_share": 0.012724516323230723,
-      "short_share": 0.0267390674590301
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.01236338084940352,
-      "genre": "ballad",
-      "long_share": 0.01437568660962658,
-      "short_share": 0.0267390674590301
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.011755655335598582,
-      "genre": "trap",
-      "long_share": 0.010208578648604713,
-      "short_share": 0.021964233984203295
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.011109964180187679,
-      "genre": "lo-fi",
-      "long_share": 0.02135994003948255,
-      "short_share": 0.010249975859294871
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.009586188499699527,
+      "date": "2026-12-12",
+      "delta": -0.02562962897511759,
       "genre": "filmi",
       "long_share": 0.02562962897511759,
-      "short_share": 0.01604344047541806
+      "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.009551603248312009,
+      "date": "2026-12-12",
+      "delta": -0.025025048877655977,
+      "genre": "indie rock",
+      "long_share": 0.048609824676399085,
+      "short_share": 0.02358477579874311
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.024892163216079906,
+      "genre": "r&b",
+      "long_share": 0.02972855039423252,
+      "short_share": 0.05462071361031243
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.017869771636526845,
+      "genre": "contemporary r&b",
+      "long_share": 0.03625886347279178,
+      "short_share": 0.054128635109318625
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.01592629720621607,
+      "genre": "art pop",
+      "long_share": 0.012854827563021629,
+      "short_share": 0.0287811247692377
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.014831879732422391,
+      "genre": "trip hop",
+      "long_share": 0.012724516323230723,
+      "short_share": 0.027556396055653114
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.013180709446026534,
+      "genre": "ballad",
+      "long_share": 0.01437568660962658,
+      "short_share": 0.027556396055653114
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.012427032397110344,
+      "genre": "trap",
+      "long_share": 0.010208578648604713,
+      "short_share": 0.022635611045715057
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.01217447468759818,
+      "genre": "lo-fi",
+      "long_share": 0.02135994003948255,
+      "short_share": 0.009185465351884371
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.01031822313050021,
+      "genre": "pop",
+      "long_share": 0.08339320659876012,
+      "short_share": 0.09371142972926033
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.010178277759976715,
+      "genre": "bedroom pop",
+      "long_share": 0.006355559873415155,
+      "short_share": 0.01653383763339187
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.009231231504905584,
+      "genre": "downtempo",
+      "long_share": 0.009231231504905584,
+      "short_share": null
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.009031978471983518,
       "genre": "instrumental hip hop",
       "long_share": 0.018524417583669597,
-      "short_share": 0.028076020831981605
+      "short_share": 0.027556396055653114
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.009551603248312009,
+      "date": "2026-12-12",
+      "delta": 0.009031978471983518,
       "genre": "lo-fi hip hop",
       "long_share": 0.018524417583669597,
-      "short_share": 0.028076020831981605
+      "short_share": 0.027556396055653114
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.008777334397528197,
       "genre": "singer-songwriter",
       "long_share": 0.008777334397528197,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.008229386013328538,
-      "genre": "bedroom pop",
-      "long_share": 0.006355559873415155,
-      "short_share": 0.014584945886743693
+      "date": "2026-12-12",
+      "delta": -0.007763886334574425,
+      "genre": "boom bap",
+      "long_share": 0.007763886334574425,
+      "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.007894278131954079,
-      "genre": "downtempo",
-      "long_share": 0.009231231504905584,
-      "short_share": 0.001336953372951505
+      "date": "2026-12-12",
+      "delta": -0.007763886334574425,
+      "genre": "instrumental",
+      "long_share": 0.007763886334574425,
+      "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": -0.007686713565626151,
+      "genre": "house",
+      "long_share": 0.008178792066619957,
+      "short_share": 0.0004920785009938056
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.007595669117008356,
       "genre": "indian pop",
       "long_share": 0.007595669117008356,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0075068898726760175,
-      "genre": "pop",
-      "long_share": 0.08339320659876012,
-      "short_share": 0.09090009647143614
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.00642693296162292,
-      "genre": "boom bap",
-      "long_share": 0.007763886334574425,
-      "short_share": 0.001336953372951505
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.00642693296162292,
-      "genre": "instrumental",
-      "long_share": 0.007763886334574425,
-      "short_share": 0.001336953372951505
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.006396187569351283,
-      "genre": "house",
-      "long_share": 0.008178792066619957,
-      "short_share": 0.0017826044972686736
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.006346603118253465,
-      "genre": "hip hop",
-      "long_share": 0.016954584238901334,
-      "short_share": 0.0233011873571548
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.006195418501415115,
+      "date": "2026-12-12",
+      "delta": -0.007532371874366619,
       "genre": "phonk",
       "long_share": 0.007532371874366619,
-      "short_share": 0.001336953372951505
+      "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.006195418501415115,
+      "date": "2026-12-12",
+      "delta": -0.007532371874366619,
       "genre": "wave",
       "long_share": 0.007532371874366619,
-      "short_share": 0.001336953372951505
+      "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.006123804045486909,
+      "date": "2026-12-12",
+      "delta": -0.006948009097047226,
       "genre": "chillwave",
       "long_share": 0.010838323834315901,
-      "short_share": 0.004714519788828992
+      "short_share": 0.003890314737268675
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.004951085741365819,
+      "date": "2026-12-12",
+      "delta": -0.005738949999517424,
+      "genre": "chillout",
+      "long_share": 0.005738949999517424,
+      "short_share": null
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.005738949999517424,
+      "genre": "drift phonk",
+      "long_share": 0.005738949999517424,
+      "short_share": null
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.005738949999517424,
+      "genre": "hardwave",
+      "long_share": 0.005738949999517424,
+      "short_share": null
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.005681026806813722,
+      "genre": "hip hop",
+      "long_share": 0.016954584238901334,
+      "short_share": 0.022635611045715057
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.005259854322312291,
       "genre": "experimental",
       "long_share": 0.005150339743156663,
-      "short_share": 0.010101425484522482
+      "short_share": 0.010410194065468954
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": 0.004736992764094244,
+      "genre": "dancehall",
+      "long_share": 0.0021521062498190344,
+      "short_share": 0.006889099013913279
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.004611656249612216,
       "genre": "hip hop soul",
       "long_share": 0.004611656249612216,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.004611656249612216,
       "genre": "neo soul",
       "long_share": 0.004611656249612216,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.004532660614938491,
-      "genre": "dancehall",
-      "long_share": 0.0021521062498190344,
-      "short_share": 0.006684766864757525
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.004422208250273504,
-      "genre": "synthwave",
-      "long_share": 0.004867859374590672,
-      "short_share": 0.0004456511243171684
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.004401996626565919,
-      "genre": "chillout",
-      "long_share": 0.005738949999517424,
-      "short_share": 0.001336953372951505
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.004401996626565919,
-      "genre": "drift phonk",
-      "long_share": 0.005738949999517424,
-      "short_share": 0.001336953372951505
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.004401996626565919,
-      "genre": "hardwave",
-      "long_share": 0.005738949999517424,
-      "short_share": 0.001336953372951505
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.004130564153412179,
+      "date": "2026-12-12",
+      "delta": 0.004403007018953184,
       "genre": "folk pop",
       "long_share": 0.004782458332931187,
-      "short_share": 0.008913022486343366
+      "short_share": 0.009185465351884371
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.004130564153412179,
+      "date": "2026-12-12",
+      "delta": 0.004403007018953184,
       "genre": "jangle pop",
       "long_share": 0.004782458332931187,
-      "short_share": 0.008913022486343366
+      "short_share": 0.009185465351884371
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.004130564153412179,
+      "date": "2026-12-12",
+      "delta": 0.004403007018953184,
       "genre": "post-punk",
       "long_share": 0.004782458332931187,
-      "short_share": 0.008913022486343366
+      "short_share": 0.009185465351884371
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0036359496775138934,
+      "date": "2026-12-12",
+      "delta": -0.004375780873596867,
+      "genre": "synthwave",
+      "long_share": 0.004867859374590672,
+      "short_share": 0.0004920785009938056
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.003890314737268675,
+      "genre": "dreamwave",
+      "long_share": null,
+      "short_share": 0.003890314737268675
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.003890314737268675,
+      "genre": "witch house",
+      "long_share": null,
+      "short_share": 0.003890314737268675
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.003840281826669647,
       "genre": "alternative hip hop",
       "long_share": 0.0030488171872436317,
-      "short_share": 0.006684766864757525
+      "short_share": 0.006889099013913279
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0034899020267335694,
       "genre": "dark ambient",
       "long_share": 0.0034899020267335694,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0033775664158774863,
-      "genre": "dreamwave",
-      "long_share": null,
-      "short_share": 0.0033775664158774863
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.0033775664158774863,
-      "genre": "witch house",
-      "long_share": null,
-      "short_share": 0.0033775664158774863
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0029798394228263553,
       "genre": "alternative pop",
       "long_share": 0.0029798394228263553,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0027769112900890764,
       "genre": "easy listening",
       "long_share": 0.0027769112900890764,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.002763471666896229,
       "genre": "pop rap",
       "long_share": 0.002763471666896229,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0027056602743936995,
       "genre": "jazz",
       "long_share": 0.0027056602743936995,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": 0.0026099705872088576,
+      "genre": "electronic",
+      "long_share": 0.023664448406378043,
+      "short_share": 0.0262744189935869
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.0024831995190219627,
       "genre": "bubblegum pop",
       "long_share": 0.0024831995190219627,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0024831995190219627,
       "genre": "future garage",
       "long_share": 0.0024831995190219627,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0024831995190219627,
       "genre": "jungle",
       "long_share": 0.0024831995190219627,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0024831995190219627,
       "genre": "uk garage",
       "long_share": 0.0024831995190219627,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0021521062498190344,
       "genre": "classical",
       "long_share": 0.0021521062498190344,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0021521062498190344,
       "genre": "world fusion",
       "long_share": 0.0021521062498190344,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.002037548394704794,
+      "date": "2026-12-12",
+      "delta": -0.0019911210180281573,
       "genre": "drum and bass",
       "long_share": 0.0024831995190219627,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.0019514904219556201,
-      "genre": "dance",
-      "long_share": 0.0023971415462727885,
-      "short_share": 0.0004456511243171684
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0019148003766120384,
       "genre": "pop rock",
       "long_share": 0.0019148003766120384,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": -0.0019050630452789828,
+      "genre": "dance",
+      "long_share": 0.0023971415462727885,
+      "short_share": 0.0004920785009938056
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.0018089493369691017,
       "genre": "smooth jazz",
       "long_share": 0.0018089493369691017,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0018089493369691017,
       "genre": "smooth soul",
       "long_share": 0.0018089493369691017,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0018089493369691017,
       "genre": "sophisti-pop",
       "long_share": 0.0018089493369691017,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0017934218748491952,
       "genre": "phonk house",
       "long_share": 0.0017934218748491952,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0017776555286966747,
       "genre": "future bass",
       "long_share": 0.0017776555286966747,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.001679295028267883,
       "genre": "west coast hip hop",
       "long_share": 0.001679295028267883,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.0016217281482338475,
-      "genre": "psychedelic rock",
-      "long_share": 0.003531661538164569,
-      "short_share": 0.0019099333899307216
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0015965828885852592,
       "genre": "hardcore hip hop",
       "long_share": 0.0015965828885852592,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": -0.0015633475341893465,
+      "genre": "psychedelic rock",
+      "long_share": 0.003531661538164569,
+      "short_share": 0.0019683140039752226
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.0014673451703311599,
       "genre": "jazz pop",
       "long_share": 0.0014673451703311599,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0014673451703311599,
       "genre": "quiet storm",
       "long_share": 0.0014673451703311599,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.0012985180521071793,
-      "genre": "neo-psychedelia",
-      "long_share": 0.003208451442037901,
-      "short_share": 0.0019099333899307216
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0012810156248922822,
       "genre": "conscious hip hop",
       "long_share": 0.0012810156248922822,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": 0.0012579239928153935,
+      "genre": "psychedelic pop",
+      "long_share": 0.009895855363044201,
+      "short_share": 0.011153779355859594
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.0012401374380626782,
+      "genre": "neo-psychedelia",
+      "long_share": 0.003208451442037901,
+      "short_share": 0.0019683140039752226
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.001229774999896591,
       "genre": "piano rock",
       "long_share": 0.001229774999896591,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.001158826442210249,
       "genre": "baroque pop",
       "long_share": 0.001158826442210249,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.001085095588144051,
       "genre": "psychedelic soul",
       "long_share": 0.001085095588144051,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0009271005132298876,
-      "genre": "psychedelic pop",
-      "long_share": 0.009895855363044201,
-      "short_share": 0.010822955876274088
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0009048402317694274,
       "genre": "blues rock",
       "long_share": 0.0009048402317694274,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0009048402317694274,
       "genre": "folk rock",
       "long_share": 0.0009048402317694274,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0008967109374245976,
       "genre": "gangsta rap",
       "long_share": 0.0008967109374245976,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0008967109374245976,
       "genre": "jazz rap",
       "long_share": 0.0008967109374245976,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": 0.000856847303359107,
+      "genre": "crossover prog",
+      "long_share": 0.0003678814102254759,
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.000856847303359107,
+      "genre": "electronic rock",
+      "long_share": 0.0003678814102254759,
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.000856847303359107,
+      "genre": "experimental rock",
+      "long_share": 0.0003678814102254759,
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.000856847303359107,
+      "genre": "idm",
+      "long_share": 0.0003678814102254759,
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.0008400611138818981,
       "genre": "country",
       "long_share": 0.0008400611138818981,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.000836380971816519,
-      "genre": "rock",
-      "long_share": 0.01079774467441075,
-      "short_share": 0.00996136370259423
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.0008267828953175405,
-      "genre": "electronic",
-      "long_share": 0.023664448406378043,
-      "short_share": 0.022837665511060503
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.0008205215879536397,
-      "genre": "crossover prog",
-      "long_share": 0.0003678814102254759,
-      "short_share": 0.0011884029981791156
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.0008205215879536397,
-      "genre": "electronic rock",
-      "long_share": 0.0003678814102254759,
-      "short_share": 0.0011884029981791156
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.0008205215879536397,
-      "genre": "experimental rock",
-      "long_share": 0.0003678814102254759,
-      "short_share": 0.0011884029981791156
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.0008205215879536397,
-      "genre": "idm",
-      "long_share": 0.0003678814102254759,
-      "short_share": 0.0011884029981791156
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0007825840908432852,
       "genre": "grunge",
       "long_share": 0.0007825840908432852,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0007825840908432852,
       "genre": "power pop",
       "long_share": 0.0007825840908432852,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0006998719511606615,
       "genre": "southern hip hop",
       "long_share": 0.0006998719511606615,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0006850253767154475,
       "genre": "blue-eyed soul",
       "long_share": 0.0006850253767154475,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0006850253767154475,
       "genre": "soft rock",
       "long_share": 0.0006850253767154475,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0006621865384058567,
       "genre": "garage rock",
       "long_share": 0.0006621865384058567,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0006621865384058567,
       "genre": "garage rock revival",
       "long_share": 0.0006621865384058567,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0006621865384058567,
       "genre": "post-punk revival",
       "long_share": 0.0006621865384058567,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.000561419021691922,
       "genre": "arena rock",
       "long_share": 0.000561419021691922,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.000561419021691922,
       "genre": "classic rock",
       "long_share": 0.000561419021691922,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.000561419021691922,
       "genre": "hard rock",
       "long_share": 0.000561419021691922,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.000561419021691922,
       "genre": "heavy metal",
       "long_share": 0.000561419021691922,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.000561419021691922,
       "genre": "progressive rock",
       "long_share": 0.000561419021691922,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.000561419021691922,
       "genre": "rock and roll",
       "long_share": 0.000561419021691922,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": -0.0004990884025003889,
+      "genre": "rock",
+      "long_share": 0.01079774467441075,
+      "short_share": 0.01029865627191036
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.0004966399038043925,
       "genre": "melodic house",
       "long_share": 0.0004966399038043925,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0004966399038043925,
       "genre": "melodic techno",
       "long_share": 0.0004966399038043925,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.00045105981310742917,
-      "genre": "disco",
-      "long_share": 0.0008967109374245976,
-      "short_share": 0.0004456511243171684
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "afro house",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "breakbeat",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "breaks",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "club",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "electro",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "electro house",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "electro-disco",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "french electro",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "french house",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "funky house",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "latin",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "new rave",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.0004456511243171684,
+      "date": "2026-12-12",
+      "delta": 0.0004920785009938056,
       "genre": "nu disco",
       "long_share": null,
-      "short_share": 0.0004456511243171684
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.00040925341194295115,
-      "genre": "britpop",
-      "long_share": 0.0015976564101220668,
-      "short_share": 0.0011884029981791156
+      "date": "2026-12-12",
+      "delta": -0.00040463243643079193,
+      "genre": "disco",
+      "long_share": 0.0008967109374245976,
+      "short_share": 0.0004920785009938056
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.00040925341194295115,
-      "genre": "post-britpop",
-      "long_share": 0.0015976564101220668,
-      "short_share": 0.0011884029981791156
-    },
-    {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0003843046874676847,
       "genre": "chipmunk soul",
       "long_share": 0.0003843046874676847,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0003843046874676847,
       "genre": "christian hip hop",
       "long_share": 0.0003843046874676847,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0003843046874676847,
       "genre": "deep house",
       "long_share": 0.0003843046874676847,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0003843046874676847,
       "genre": "electropop",
       "long_share": 0.0003843046874676847,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.0003843046874676847,
       "genre": "experimental hip hop",
       "long_share": 0.0003843046874676847,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
+      "delta": -0.00037292769653748383,
+      "genre": "britpop",
+      "long_share": 0.0015976564101220668,
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -0.00037292769653748383,
+      "genre": "post-britpop",
+      "long_share": 0.0015976564101220668,
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 0.0003602073995547145,
+      "genre": "chamber pop",
+      "long_share": 0.0008645213140298684,
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
       "delta": -0.00034342121007750547,
       "genre": "acoustic rock",
       "long_share": 0.00034342121007750547,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.00034342121007750547,
       "genre": "americana",
       "long_share": 0.00034342121007750547,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.00034342121007750547,
       "genre": "blues",
       "long_share": 0.00034342121007750547,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.00034342121007750547,
       "genre": "country rock",
       "long_share": 0.00034342121007750547,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.00034160416663794196,
       "genre": "dance-rock",
       "long_share": 0.00034160416663794196,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.00034160416663794196,
       "genre": "funk",
       "long_share": 0.00034160416663794196,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "delta": -0.00034160416663794196,
       "genre": "pop soul",
       "long_share": 0.00034160416663794196,
       "short_share": null
     },
     {
-      "date": "2026-12-11",
-      "delta": 0.00032388168414924717,
-      "genre": "chamber pop",
-      "long_share": 0.0008645213140298684,
-      "short_share": 0.0011884029981791156
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.00022397317063737113,
-      "genre": "alternative rock",
-      "long_share": 0.009739685748914434,
-      "short_share": 0.009515712578277062
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.00015833504954778288,
+      "date": "2026-12-12",
+      "delta": 0.0001946607649532502,
       "genre": "art rock",
       "long_share": 0.0010300679486313327,
-      "short_share": 0.0011884029981791156
+      "short_share": 0.001224728713584583
     },
     {
-      "date": "2026-12-11",
-      "delta": -0.00013969160989693,
-      "genre": "alternative dance",
-      "long_share": 0.0020496249998276516,
-      "short_share": 0.0019099333899307216
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.00013969160989693,
-      "genre": "leftfield",
-      "long_share": 0.0020496249998276516,
-      "short_share": 0.0019099333899307216
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.00013969160989693,
-      "genre": "psychedelic",
-      "long_share": 0.0020496249998276516,
-      "short_share": 0.0019099333899307216
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.00013969160989693,
-      "genre": "space rock",
-      "long_share": 0.0020496249998276516,
-      "short_share": 0.0019099333899307216
-    },
-    {
-      "date": "2026-12-11",
-      "delta": -0.00013902002187435097,
-      "genre": "indietronica",
-      "long_share": 0.0032373564099841884,
-      "short_share": 0.0030983363881098374
-    },
-    {
-      "date": "2026-12-11",
-      "delta": 0.00010734627006055912,
+      "date": "2026-12-12",
+      "delta": 0.0001900993621426635,
       "genre": "electronica",
       "long_share": 0.001526707852435725,
-      "short_share": 0.0016340541224962842
+      "short_share": 0.0017168072145783886
     },
     {
-      "date": "2026-12-11",
-      "delta": -5.098877948722414e-05,
-      "genre": "edm",
-      "long_share": 0.0004966399038043925,
-      "short_share": 0.0004456511243171684
+      "date": "2026-12-12",
+      "delta": -8.131099585242897e-05,
+      "genre": "alternative dance",
+      "long_share": 0.0020496249998276516,
+      "short_share": 0.0019683140039752226
     },
     {
-      "date": "2026-12-11",
-      "delta": 3.7937497110354657e-05,
+      "date": "2026-12-12",
+      "delta": -8.131099585242897e-05,
+      "genre": "leftfield",
+      "long_share": 0.0020496249998276516,
+      "short_share": 0.0019683140039752226
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -8.131099585242897e-05,
+      "genre": "psychedelic",
+      "long_share": 0.0020496249998276516,
+      "short_share": 0.0019683140039752226
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -8.131099585242897e-05,
+      "genre": "space rock",
+      "long_share": 0.0020496249998276516,
+      "short_share": 0.0019683140039752226
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 7.426321251582197e-05,
       "genre": "post-grunge",
       "long_share": 0.001150465501068761,
-      "short_share": 0.0011884029981791156
+      "short_share": 0.001224728713584583
+    },
+    {
+      "date": "2026-12-12",
+      "delta": 6.68920220021213e-05,
+      "genre": "alternative rock",
+      "long_share": 0.009739685748914434,
+      "short_share": 0.009806577770916555
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -4.431369242438284e-05,
+      "genre": "indietronica",
+      "long_share": 0.0032373564099841884,
+      "short_share": 0.0031930427175598055
+    },
+    {
+      "date": "2026-12-12",
+      "delta": -4.5614028105869005e-06,
+      "genre": "edm",
+      "long_share": 0.0004966399038043925,
+      "short_share": 0.0004920785009938056
     }
   ],
   "half_life": {
     "available": true,
     "median_days": 21.0,
-    "spells_have": 86,
+    "spells_have": 88,
     "spells_needed": 10
   },
   "headline": {
-    "divergence_artists": 0.5161290322580645,
+    "divergence_artists": 0.4827586206896552,
     "divergence_tracks": 0.2,
-    "entries_7d": 14,
-    "exits_7d": 8,
+    "entries_7d": 13,
+    "exits_7d": 10,
     "phase": {
       "name": "drifting",
-      "overlap": 0.5161290322580645,
-      "position": 48,
+      "overlap": 0.4827586206896552,
+      "position": 52,
       "sentence": "Half old favourites, half new discoveries — you're drifting, not settled."
     }
   },
@@ -1164,88 +1164,88 @@
         {
           "gap": 43,
           "long": null,
-          "name": "AP Dhillon",
+          "name": "Pastel Ghost",
           "short": 17,
-          "spotify_id": "6LEG9Ld1aLImEFEVHdWNSB",
+          "spotify_id": "06O23tLg0or676h8EEzH7W",
+          "subtitle": ""
+        },
+        {
+          "gap": 42,
+          "long": null,
+          "name": ".diedlonely",
+          "short": 18,
+          "spotify_id": "2LbjW13j6rNtFgYcPjR2ur",
           "subtitle": ""
         },
         {
           "gap": 41,
           "long": null,
-          "name": "Pastel Ghost",
+          "name": "AP Dhillon",
           "short": 19,
-          "spotify_id": "06O23tLg0or676h8EEzH7W",
+          "spotify_id": "6LEG9Ld1aLImEFEVHdWNSB",
           "subtitle": ""
         },
         {
-          "gap": 39,
-          "long": null,
-          "name": ".diedlonely",
-          "short": 21,
-          "spotify_id": "2LbjW13j6rNtFgYcPjR2ur",
-          "subtitle": ""
-        },
-        {
-          "gap": 38,
+          "gap": 40,
           "long": null,
           "name": "Chezile",
-          "short": 22,
+          "short": 20,
           "spotify_id": "1EmdfupUQDpXOcb4Nj2mBH",
           "subtitle": ""
         },
         {
-          "gap": 35,
+          "gap": 37,
           "long": null,
           "name": "Stoic Bliss",
-          "short": 25,
+          "short": 23,
           "spotify_id": "3rgl5maOkVyXSlgBTWxovp",
+          "subtitle": ""
+        },
+        {
+          "gap": 36,
+          "long": null,
+          "name": "dxxm",
+          "short": 24,
+          "spotify_id": "4yo30hqDal7O1uXgWjh7BV",
           "subtitle": ""
         },
         {
           "gap": 34,
           "long": null,
-          "name": "dxxm",
+          "name": "sincerely Lue.",
           "short": 26,
-          "spotify_id": "4yo30hqDal7O1uXgWjh7BV",
+          "spotify_id": "68bqztJbjbjG36rYWZ0D5Y",
+          "subtitle": ""
+        },
+        {
+          "gap": 33,
+          "long": null,
+          "name": "Hasan Raheem",
+          "short": 27,
+          "spotify_id": "6gIqKYKRmltKfkTnxhMv8V",
           "subtitle": ""
         },
         {
           "gap": 32,
           "long": null,
-          "name": "sincerely Lue.",
+          "name": "Justice",
           "short": 28,
-          "spotify_id": "68bqztJbjbjG36rYWZ0D5Y",
+          "spotify_id": "1gR0gsQYfi6joyO1dlp76N",
           "subtitle": ""
         },
         {
           "gap": 31,
           "long": null,
-          "name": "Hasan Raheem",
-          "short": 29,
-          "spotify_id": "6gIqKYKRmltKfkTnxhMv8V",
-          "subtitle": ""
-        },
-        {
-          "gap": 30,
-          "long": null,
-          "name": "Justice",
-          "short": 30,
-          "spotify_id": "1gR0gsQYfi6joyO1dlp76N",
-          "subtitle": ""
-        },
-        {
-          "gap": 29,
-          "long": null,
           "name": "shezzz",
-          "short": 31,
+          "short": 29,
           "spotify_id": "20SrPfIAlnd1pEIl8LwDAN",
           "subtitle": ""
         },
         {
-          "gap": 27,
+          "gap": 29,
           "long": 50,
           "name": "Indalo",
-          "short": 23,
+          "short": 21,
           "spotify_id": "37LGjqM0je1KNrLRD3MZ47",
           "subtitle": ""
         },
@@ -1258,6 +1258,14 @@
           "subtitle": ""
         },
         {
+          "gap": 10,
+          "long": 32,
+          "name": "Mitraz",
+          "short": 22,
+          "spotify_id": "3iGhlvzpXc0UHBQ7klAItX",
+          "subtitle": ""
+        },
+        {
           "gap": 9,
           "long": 15,
           "name": "Tory Lanez",
@@ -1266,29 +1274,27 @@
           "subtitle": ""
         },
         {
-          "gap": 8,
-          "long": 32,
-          "name": "Mitraz",
-          "short": 24,
-          "spotify_id": "3iGhlvzpXc0UHBQ7klAItX",
-          "subtitle": ""
-        },
-        {
-          "gap": 5,
+          "gap": 7,
           "long": 23,
           "name": "LONOWN",
-          "short": 18,
+          "short": 16,
           "spotify_id": "700c9Qz2z6HZKTumeliKAw",
           "subtitle": ""
         }
       ],
       "counts": {
-        "both": 16,
-        "long_only": 34,
+        "both": 14,
+        "long_only": 36,
         "short_only": 15
       },
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "fading": [
+        {
+          "long": 3,
+          "name": "Øneheart",
+          "spotify_id": "0dgJbQ0bKPyUXco8hEXN7X",
+          "subtitle": ""
+        },
         {
           "long": 7,
           "name": "SZA",
@@ -1305,6 +1311,12 @@
           "long": 10,
           "name": "d4vd",
           "spotify_id": "5y8tKLUfMvliMe8IKamR32",
+          "subtitle": ""
+        },
+        {
+          "long": 11,
+          "name": "Pritam",
+          "spotify_id": "1wRPtKGflJrBx9BmLsSwlU",
           "subtitle": ""
         },
         {
@@ -1396,18 +1408,6 @@
           "name": "Engelbert Humperdinck",
           "spotify_id": "17XXKfRBMCWvLrqGoNkJXm",
           "subtitle": ""
-        },
-        {
-          "long": 33,
-          "name": "Doja Cat",
-          "spotify_id": "5cj0lLjcoR7YOSnhnX0Po5",
-          "subtitle": ""
-        },
-        {
-          "long": 34,
-          "name": "The Marías",
-          "spotify_id": "2sSGPbdZJkaSE2AbcGOACx",
-          "subtitle": ""
         }
       ],
       "kind": "artist"
@@ -1457,18 +1457,18 @@
         {
           "gap": 53,
           "long": null,
-          "name": "Khayaal",
+          "name": "Out of Time",
           "short": 7,
-          "spotify_id": "4D8eFUu6Hvulrq6CGqGaLR",
-          "subtitle": "Talwiinder"
+          "spotify_id": "2SLwbpExuoBDZBpjfefCtV",
+          "subtitle": "The Weeknd"
         },
         {
           "gap": 52,
           "long": null,
-          "name": "Out of Time",
+          "name": "Khayaal",
           "short": 8,
-          "spotify_id": "2SLwbpExuoBDZBpjfefCtV",
-          "subtitle": "The Weeknd"
+          "spotify_id": "4D8eFUu6Hvulrq6CGqGaLR",
+          "subtitle": "Talwiinder"
         },
         {
           "gap": 51,
@@ -1513,10 +1513,10 @@
         {
           "gap": 45,
           "long": null,
-          "name": "Hong Kong (feat. 王菲季候風)",
+          "name": "No Other Heart",
           "short": 15,
-          "spotify_id": "2KSPGgMz3fdWRGSiinMSSh",
-          "subtitle": "The Weeknd"
+          "spotify_id": "3J31Ng3dKKJ6sEHDtV9hSp",
+          "subtitle": "Mac DeMarco"
         },
         {
           "gap": 44,
@@ -1529,50 +1529,50 @@
         {
           "gap": 44,
           "long": null,
-          "name": "Dhundhala",
+          "name": "Hong Kong (feat. 王菲季候風)",
           "short": 16,
-          "spotify_id": "5XseQZ9TGr06Rv1Ye6wCu0",
-          "subtitle": "Yashraj"
+          "spotify_id": "2KSPGgMz3fdWRGSiinMSSh",
+          "subtitle": "The Weeknd"
         },
         {
           "gap": 43,
           "long": null,
-          "name": "Ballad of a Badman",
+          "name": "Dhundhala",
           "short": 17,
+          "spotify_id": "5XseQZ9TGr06Rv1Ye6wCu0",
+          "subtitle": "Yashraj"
+        },
+        {
+          "gap": 42,
+          "long": null,
+          "name": "Ballad of a Badman",
+          "short": 18,
           "spotify_id": "2PLOCIYlFr8XxNsz0Lgs4l",
           "subtitle": "Tory Lanez"
         },
         {
-          "gap": 41,
+          "gap": 40,
           "long": null,
           "name": "Last of a Dying Breed",
-          "short": 19,
+          "short": 20,
           "spotify_id": "7b9FXvaDafdfqKuoq9ai5Q",
           "subtitle": "Joji"
         },
         {
-          "gap": 40,
+          "gap": 39,
           "long": null,
           "name": "The Color Violet",
-          "short": 20,
+          "short": 21,
           "spotify_id": "3azJifCSqg9fRij2yKIbWz",
           "subtitle": "Tory Lanez"
         },
         {
-          "gap": 39,
-          "long": null,
-          "name": "Tu Aake Dekhle",
-          "short": 21,
-          "spotify_id": "5BKKKNwrebowaMoUdBaNby",
-          "subtitle": "King"
-        },
-        {
           "gap": 38,
           "long": null,
-          "name": "No Other Heart",
+          "name": "Tu Aake Dekhle",
           "short": 22,
-          "spotify_id": "3J31Ng3dKKJ6sEHDtV9hSp",
-          "subtitle": "Mac DeMarco"
+          "spotify_id": "5BKKKNwrebowaMoUdBaNby",
+          "subtitle": "King"
         }
       ],
       "counts": {
@@ -1580,7 +1580,7 @@
         "long_only": 40,
         "short_only": 40
       },
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "fading": [
         {
           "long": 1,
@@ -1685,7 +1685,7 @@
           "subtitle": "Joji"
         },
         {
-          "long": 24,
+          "long": 25,
           "name": "Kokuten (Sasuke's Epic Theme from Naruto)",
           "spotify_id": "2TQve4B4jpyUqvxDHzNZAu",
           "subtitle": "Nico Bellisario"
@@ -1715,6 +1715,7 @@
     "0JpcVTQz4Pgmplp9sxJnnB": "https://i.scdn.co/image/ab67616d0000485163088ed0eacdd7715b29d259",
     "0SCLsDJtC7DmOwks1tsszt": "https://i.scdn.co/image/ab67616d0000485164fa1bda999f4fbd2b7c4bb7",
     "0Y6dVaC9DZtPNH4591M42W": "https://i.scdn.co/image/ab6761610000f178d80695211689a9c8c3fee3b0",
+    "0dgJbQ0bKPyUXco8hEXN7X": "https://i.scdn.co/image/ab6761610000f178d4c269b485b26d528162212f",
     "0pqGjnvS5HX3PpvMaepx3Q": "https://i.scdn.co/image/ab67616d00004851d964c9adf9f1ad43cb77916d",
     "0wf0kncEWHLMGqYqXgZql8": "https://i.scdn.co/image/ab6761610000f1786797b3d05050c2948e2bdb6c",
     "17XXKfRBMCWvLrqGoNkJXm": "https://i.scdn.co/image/ab6761610000f1780f3aa6415854de11e7d9c532",
@@ -1723,6 +1724,7 @@
     "1gCpf5jhAqegPJeXG0BCn5": "https://i.scdn.co/image/ab67616d00004851e57698883e7259c2218dd1f3",
     "1gR0gsQYfi6joyO1dlp76N": "https://i.scdn.co/image/ab6761610000f17831f6a05c867dce1ef426c2e0",
     "1oAwsWBovWRIp7qLMGPIet": "https://i.scdn.co/image/ab67616d00004851dfed999f959177dfc4f33cdc",
+    "1wRPtKGflJrBx9BmLsSwlU": "https://i.scdn.co/image/ab6761610000f178cb6926f44f620555ba444fca",
     "20SrPfIAlnd1pEIl8LwDAN": "https://i.scdn.co/image/ab6761610000f1786c3b17ec2ec65b072f99ee74",
     "28pUgp8Cifsnwrv5Mvltyz": "https://i.scdn.co/image/ab67616d0000485171f2d92aa95b03924c4b824a",
     "2KSPGgMz3fdWRGSiinMSSh": "https://i.scdn.co/image/ab6742d3000052b703bc4fcc9236869d09ef7316",
@@ -1737,7 +1739,6 @@
     "2jku7tDXc6XoB6MO2hFuqg": "https://i.scdn.co/image/ab6761610000f1780bb76de09defd5d14e735176",
     "2lX53kXvYnvpV8Vqfe4S7s": "https://i.scdn.co/image/ab67616d00004851518e98ce0ef69f7ce0781157",
     "2mlNgAeIBnL78ZriXgrRHz": "https://i.scdn.co/image/ab67616d00004851cdd1a8a427b3f81f4f4f4f7d",
-    "2sSGPbdZJkaSE2AbcGOACx": "https://i.scdn.co/image/ab6761610000f178af586afa2b397f1288683a76",
     "37LGjqM0je1KNrLRD3MZ47": "https://i.scdn.co/image/ab6761610000f178fd65a37d2566f3eb8055608d",
     "37s1WRi8s1rZysbjvBGrEd": "https://i.scdn.co/image/ab67616d00004851fae95a2438622b7d630808a7",
     "3DeHMjvYP73Pycy8va8RKY": "https://i.scdn.co/image/ab6761610000f1787e509af8bbc3833a2b116f6f",
@@ -1765,7 +1766,6 @@
     "5E02BgqYNN9VzafXrYP6Np": "https://i.scdn.co/image/ab67616d000048518324db1ae37be249aed887e7",
     "5MCbGWnNLLjoHpbDO3BOgi": "https://i.scdn.co/image/ab67616d00004851ce21daa535d4c25bdbde68e7",
     "5XseQZ9TGr06Rv1Ye6wCu0": "https://i.scdn.co/image/ab67616d00004851531cec6b022e44d52a5d92d2",
-    "5cj0lLjcoR7YOSnhnX0Po5": "https://i.scdn.co/image/ab6761610000f1788a0644455ebfa7d3976f5101",
     "5rK4GDNiHYC3NUPV3ME4J4": "https://i.scdn.co/image/ab67616d00004851abca1904706dfa3593d1bba3",
     "5y8tKLUfMvliMe8IKamR32": "https://i.scdn.co/image/ab6761610000f1787dad3e7c38bc881e6d2ae432",
     "68bqztJbjbjG36rYWZ0D5Y": "https://i.scdn.co/image/ab6761610000f1788e2c0aed235adbce76db1565",
@@ -1993,7 +1993,6 @@
     "593knnQN4REEshx8th9zgK": "Strangers",
     "59oBQlP5xoa5cfPkonNNnT": "Nafeesisboujee",
     "5BKKKNwrebowaMoUdBaNby": "Tu Aake Dekhle",
-    "5CQ30WqJwcep0pYcV4AMNc": "Stairway to Heaven - Remaster",
     "5E02BgqYNN9VzafXrYP6Np": "Heavenly",
     "5INjqkS1o8h1imAzPqGZBb": "Tame Impala",
     "5K4W6rqBFWDnAN6FQUkS6x": "Kanye West",
@@ -2063,7 +2062,6 @@
     "78rUTD7y6Cy67W1RVzYs7t": "PinkPantheress",
     "7AsG1F1eMWd17RYan8M3Wm": "Dil Nu",
     "7CL1T9G9yTPz0LtVMBUHbm": "Saya Figan",
-    "7CajNmpbOovFoOoasH2HaY": "Calvin Harris",
     "7Csa4PStpuYIfUqNMKQ4V8": "Barbaad (From \"Saiyaara\")",
     "7DY756WOLyOz2Xnhw4EFiC": "São Paulo (feat. Anitta)",
     "7DnGg8oSlC3E7KalkRWaxN": "Dhup Chaya",
@@ -2095,256 +2093,6 @@
     "artist": {
       "long_term": [
         {
-          "date": "2026-10-12",
-          "id": "1QAJqy2dA3ihHBFIHRphZj",
-          "rank": 1
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0dgJbQ0bKPyUXco8hEXN7X",
-          "rank": 2
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-          "rank": 3
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3MZsBdqDrRTJihTHQrO6Dq",
-          "rank": 4
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6hIXwlI4wny3zYuB6cDBBk",
-          "rank": 5
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7tYKF4w9nC0nq9CsPZTHyP",
-          "rank": 6
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6znPk9JRNmg6uyB6h8nJu3",
-          "rank": 7
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5y8tKLUfMvliMe8IKamR32",
-          "rank": 8
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5INjqkS1o8h1imAzPqGZBb",
-          "rank": 9
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1wRPtKGflJrBx9BmLsSwlU",
-          "rank": 10
-        },
-        {
-          "date": "2026-10-12",
-          "id": "78rUTD7y6Cy67W1RVzYs7t",
-          "rank": 11
-        },
-        {
-          "date": "2026-10-12",
-          "id": "77SW9BnxLY8rJ0RciFqkHh",
-          "rank": 12
-        },
-        {
-          "date": "2026-10-12",
-          "id": "05etL4pzWd6TSv1x5WrlG3",
-          "rank": 13
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3Sz7ZnJQBIHsXLUSo0OQtM",
-          "rank": 14
-        },
-        {
-          "date": "2026-10-12",
-          "id": "47zz7sob9NUcODy0BTDvKx",
-          "rank": 15
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4gdMJYnopf2nEUcanAwstx",
-          "rank": 16
-        },
-        {
-          "date": "2026-10-12",
-          "id": "00FQb4jTyendYWaN8pK0wa",
-          "rank": 17
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2YZyLoL8N0Wb9xBt1NhZWg",
-          "rank": 18
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4gzpq5DPGxSnKTe4SA8HAU",
-          "rank": 19
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5mWQT8CLTa4mAQAJdFjHb1",
-          "rank": 20
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6ft7JnxMyZhp7N52qzHymY",
-          "rank": 21
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2jku7tDXc6XoB6MO2hFuqg",
-          "rank": 22
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4KRllJ2dEeoqvxOQLOgOsI",
-          "rank": 23
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4MrQDA45Gd0llLrwFUzimG",
-          "rank": 24
-        },
-        {
-          "date": "2026-10-12",
-          "id": "06O23tLg0or676h8EEzH7W",
-          "rank": 25
-        },
-        {
-          "date": "2026-10-12",
-          "id": "700c9Qz2z6HZKTumeliKAw",
-          "rank": 26
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0Y6dVaC9DZtPNH4591M42W",
-          "rank": 27
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7Ln80lUS6He07XvHI8qqHH",
-          "rank": 28
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3zmfs9cQwzJl575W1ZYXeT",
-          "rank": 29
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2exebQUDoIoT0dXA8BcN1P",
-          "rank": 30
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0wf0kncEWHLMGqYqXgZql8",
-          "rank": 31
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3DeHMjvYP73Pycy8va8RKY",
-          "rank": 32
-        },
-        {
-          "date": "2026-10-12",
-          "id": "17XXKfRBMCWvLrqGoNkJXm",
-          "rank": 33
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5cj0lLjcoR7YOSnhnX0Po5",
-          "rank": 34
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4RRmL81NhhouCKGo8I6GaU",
-          "rank": 35
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1cGyguqPQY22oUd4fKglFS",
-          "rank": 36
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5K4W6rqBFWDnAN6FQUkS6x",
-          "rank": 37
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2sSGPbdZJkaSE2AbcGOACx",
-          "rank": 38
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2h93pZq0e7k5yf4dywlkpM",
-          "rank": 39
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3TVXtAsR1Inumwj472S9r4",
-          "rank": 40
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1mYsTxnqsietFxj1OgoGbG",
-          "rank": 41
-        },
-        {
-          "date": "2026-10-12",
-          "id": "19ra5tSw0tWufvUp8GotLo",
-          "rank": 42
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3iGhlvzpXc0UHBQ7klAItX",
-          "rank": 43
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0iEtIxbK0KxaSlF7G42ZOp",
-          "rank": 44
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0klU31gyC6EZqKgLvVANCy",
-          "rank": 45
-        },
-        {
-          "date": "2026-10-12",
-          "id": "36QJpDe2go2KgaRleHCDTp",
-          "rank": 46
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4yvcSjfu4PC0CYQyLy4wSq",
-          "rank": 47
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0hEurMDQu99nJRq8pTxO14",
-          "rank": 48
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6YJ4EgQzDfJnIHRbqIHAdD",
-          "rank": 49
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7gW0r5CkdEUMm42w9XpyZO",
-          "rank": 50
-        },
-        {
           "date": "2026-10-13",
           "id": "1QAJqy2dA3ihHBFIHRphZj",
           "rank": 1
@@ -17091,262 +16839,262 @@
         },
         {
           "date": "2026-12-11",
+          "id": "37LGjqM0je1KNrLRD3MZ47",
+          "rank": 50
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1QAJqy2dA3ihHBFIHRphZj",
+          "rank": 1
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+          "rank": 2
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0dgJbQ0bKPyUXco8hEXN7X",
+          "rank": 3
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3MZsBdqDrRTJihTHQrO6Dq",
+          "rank": 4
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6hIXwlI4wny3zYuB6cDBBk",
+          "rank": 5
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3Sz7ZnJQBIHsXLUSo0OQtM",
+          "rank": 6
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7tYKF4w9nC0nq9CsPZTHyP",
+          "rank": 7
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6znPk9JRNmg6uyB6h8nJu3",
+          "rank": 8
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5INjqkS1o8h1imAzPqGZBb",
+          "rank": 9
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5y8tKLUfMvliMe8IKamR32",
+          "rank": 10
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1wRPtKGflJrBx9BmLsSwlU",
+          "rank": 11
+        },
+        {
+          "date": "2026-12-12",
+          "id": "77SW9BnxLY8rJ0RciFqkHh",
+          "rank": 12
+        },
+        {
+          "date": "2026-12-12",
+          "id": "78rUTD7y6Cy67W1RVzYs7t",
+          "rank": 13
+        },
+        {
+          "date": "2026-12-12",
+          "id": "05etL4pzWd6TSv1x5WrlG3",
+          "rank": 14
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2jku7tDXc6XoB6MO2hFuqg",
+          "rank": 15
+        },
+        {
+          "date": "2026-12-12",
+          "id": "47zz7sob9NUcODy0BTDvKx",
+          "rank": 16
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4gdMJYnopf2nEUcanAwstx",
+          "rank": 17
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2YZyLoL8N0Wb9xBt1NhZWg",
+          "rank": 18
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5mWQT8CLTa4mAQAJdFjHb1",
+          "rank": 19
+        },
+        {
+          "date": "2026-12-12",
+          "id": "00FQb4jTyendYWaN8pK0wa",
+          "rank": 20
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4gzpq5DPGxSnKTe4SA8HAU",
+          "rank": 21
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6ft7JnxMyZhp7N52qzHymY",
+          "rank": 22
+        },
+        {
+          "date": "2026-12-12",
+          "id": "700c9Qz2z6HZKTumeliKAw",
+          "rank": 23
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4KRllJ2dEeoqvxOQLOgOsI",
+          "rank": 24
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4MrQDA45Gd0llLrwFUzimG",
+          "rank": 25
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7Ln80lUS6He07XvHI8qqHH",
+          "rank": 26
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0wf0kncEWHLMGqYqXgZql8",
+          "rank": 27
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2exebQUDoIoT0dXA8BcN1P",
+          "rank": 28
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0Y6dVaC9DZtPNH4591M42W",
+          "rank": 29
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3DeHMjvYP73Pycy8va8RKY",
+          "rank": 30
+        },
+        {
+          "date": "2026-12-12",
+          "id": "17XXKfRBMCWvLrqGoNkJXm",
+          "rank": 31
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3iGhlvzpXc0UHBQ7klAItX",
+          "rank": 32
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5cj0lLjcoR7YOSnhnX0Po5",
+          "rank": 33
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2sSGPbdZJkaSE2AbcGOACx",
+          "rank": 34
+        },
+        {
+          "date": "2026-12-12",
+          "id": "06eRdiCBgFUhiuFjei0eH2",
+          "rank": 35
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4RRmL81NhhouCKGo8I6GaU",
+          "rank": 36
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1cGyguqPQY22oUd4fKglFS",
+          "rank": 37
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2h93pZq0e7k5yf4dywlkpM",
+          "rank": 38
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4Z8W4fKeB5YxbusRsdQVPb",
+          "rank": 39
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1mYsTxnqsietFxj1OgoGbG",
+          "rank": 40
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3TVXtAsR1Inumwj472S9r4",
+          "rank": 41
+        },
+        {
+          "date": "2026-12-12",
+          "id": "19ra5tSw0tWufvUp8GotLo",
+          "rank": 42
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0iEtIxbK0KxaSlF7G42ZOp",
+          "rank": 43
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0klU31gyC6EZqKgLvVANCy",
+          "rank": 44
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4yvcSjfu4PC0CYQyLy4wSq",
+          "rank": 45
+        },
+        {
+          "date": "2026-12-12",
+          "id": "36QJpDe2go2KgaRleHCDTp",
+          "rank": 46
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0hEurMDQu99nJRq8pTxO14",
+          "rank": 47
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5K4W6rqBFWDnAN6FQUkS6x",
+          "rank": 48
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1AbJ2cmwK400LSvdvBL5Jc",
+          "rank": 49
+        },
+        {
+          "date": "2026-12-12",
           "id": "37LGjqM0je1KNrLRD3MZ47",
           "rank": 50
         }
       ],
       "medium_term": [
         {
-          "date": "2026-10-12",
-          "id": "3MZsBdqDrRTJihTHQrO6Dq",
-          "rank": 1
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-          "rank": 2
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6hIXwlI4wny3zYuB6cDBBk",
-          "rank": 3
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1QAJqy2dA3ihHBFIHRphZj",
-          "rank": 4
-        },
-        {
-          "date": "2026-10-12",
-          "id": "05etL4pzWd6TSv1x5WrlG3",
-          "rank": 5
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6znPk9JRNmg6uyB6h8nJu3",
-          "rank": 6
-        },
-        {
-          "date": "2026-10-12",
-          "id": "77SW9BnxLY8rJ0RciFqkHh",
-          "rank": 7
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5INjqkS1o8h1imAzPqGZBb",
-          "rank": 8
-        },
-        {
-          "date": "2026-10-12",
-          "id": "47zz7sob9NUcODy0BTDvKx",
-          "rank": 9
-        },
-        {
-          "date": "2026-10-12",
-          "id": "700c9Qz2z6HZKTumeliKAw",
-          "rank": 10
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2jku7tDXc6XoB6MO2hFuqg",
-          "rank": 11
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1cGyguqPQY22oUd4fKglFS",
-          "rank": 12
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3Sz7ZnJQBIHsXLUSo0OQtM",
-          "rank": 13
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0wf0kncEWHLMGqYqXgZql8",
-          "rank": 14
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0klU31gyC6EZqKgLvVANCy",
-          "rank": 15
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7Ln80lUS6He07XvHI8qqHH",
-          "rank": 16
-        },
-        {
-          "date": "2026-10-12",
-          "id": "37LGjqM0je1KNrLRD3MZ47",
-          "rank": 17
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4Z8W4fKeB5YxbusRsdQVPb",
-          "rank": 18
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5cj0lLjcoR7YOSnhnX0Po5",
-          "rank": 19
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1wRPtKGflJrBx9BmLsSwlU",
-          "rank": 20
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5y8tKLUfMvliMe8IKamR32",
-          "rank": 21
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5mWQT8CLTa4mAQAJdFjHb1",
-          "rank": 22
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0Y6dVaC9DZtPNH4591M42W",
-          "rank": 23
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2h93pZq0e7k5yf4dywlkpM",
-          "rank": 24
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6LEG9Ld1aLImEFEVHdWNSB",
-          "rank": 25
-        },
-        {
-          "date": "2026-10-12",
-          "id": "17XXKfRBMCWvLrqGoNkJXm",
-          "rank": 26
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0hEurMDQu99nJRq8pTxO14",
-          "rank": 27
-        },
-        {
-          "date": "2026-10-12",
-          "id": "60jYUgQzKAtnJoXKGk1GNn",
-          "rank": 28
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3DeHMjvYP73Pycy8va8RKY",
-          "rank": 29
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3zoceu8YD9dVjL4jaleJLg",
-          "rank": 30
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7fhlWsdi6oTTxj8d3uYIAn",
-          "rank": 31
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7tYKF4w9nC0nq9CsPZTHyP",
-          "rank": 32
-        },
-        {
-          "date": "2026-10-12",
-          "id": "00FQb4jTyendYWaN8pK0wa",
-          "rank": 33
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7lzordPuZEXxwt9aoVZYmG",
-          "rank": 34
-        },
-        {
-          "date": "2026-10-12",
-          "id": "59oBQlP5xoa5cfPkonNNnT",
-          "rank": 35
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2tIP7SsRs7vjIcLrU85W8J",
-          "rank": 36
-        },
-        {
-          "date": "2026-10-12",
-          "id": "66CXWjxzNUsdJxJ2JdwvnR",
-          "rank": 37
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3mIj9lX2MWuHmhNCA7LSCW",
-          "rank": 38
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3AA28KZvwAUcZuOKwyblJQ",
-          "rank": 39
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4gdMJYnopf2nEUcanAwstx",
-          "rank": 40
-        },
-        {
-          "date": "2026-10-12",
-          "id": "06eRdiCBgFUhiuFjei0eH2",
-          "rank": 41
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0iEtIxbK0KxaSlF7G42ZOp",
-          "rank": 42
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2YZyLoL8N0Wb9xBt1NhZWg",
-          "rank": 43
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5c7JjKTazKNQubk2GjgbJT",
-          "rank": 44
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0qjWYusrckF9BpkvWaoKRO",
-          "rank": 45
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7b6Ui7JVaBDEfZB9k6nHL0",
-          "rank": 46
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4dpARuHxo51G3z768sgnrY",
-          "rank": 47
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0xRXCcSX89eobfrshSVdyu",
-          "rank": 48
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1AbJ2cmwK400LSvdvBL5Jc",
-          "rank": 49
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5ThqNILsplOvwjj9kx0Hnt",
-          "rank": 50
-        },
-        {
           "date": "2026-10-13",
           "id": "3MZsBdqDrRTJihTHQrO6Dq",
           "rank": 1
@@ -31843,261 +31591,261 @@
         },
         {
           "date": "2026-12-11",
+          "id": "0xRXCcSX89eobfrshSVdyu",
+          "rank": 50
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+          "rank": 1
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3MZsBdqDrRTJihTHQrO6Dq",
+          "rank": 2
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6hIXwlI4wny3zYuB6cDBBk",
+          "rank": 3
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3Sz7ZnJQBIHsXLUSo0OQtM",
+          "rank": 4
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1QAJqy2dA3ihHBFIHRphZj",
+          "rank": 5
+        },
+        {
+          "date": "2026-12-12",
+          "id": "77SW9BnxLY8rJ0RciFqkHh",
+          "rank": 6
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2jku7tDXc6XoB6MO2hFuqg",
+          "rank": 7
+        },
+        {
+          "date": "2026-12-12",
+          "id": "05etL4pzWd6TSv1x5WrlG3",
+          "rank": 8
+        },
+        {
+          "date": "2026-12-12",
+          "id": "47zz7sob9NUcODy0BTDvKx",
+          "rank": 9
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5INjqkS1o8h1imAzPqGZBb",
+          "rank": 10
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6znPk9JRNmg6uyB6h8nJu3",
+          "rank": 11
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4Z8W4fKeB5YxbusRsdQVPb",
+          "rank": 12
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1cGyguqPQY22oUd4fKglFS",
+          "rank": 13
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1wRPtKGflJrBx9BmLsSwlU",
+          "rank": 14
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0wf0kncEWHLMGqYqXgZql8",
+          "rank": 15
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0klU31gyC6EZqKgLvVANCy",
+          "rank": 16
+        },
+        {
+          "date": "2026-12-12",
+          "id": "37LGjqM0je1KNrLRD3MZ47",
+          "rank": 17
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7Ln80lUS6He07XvHI8qqHH",
+          "rank": 18
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5cj0lLjcoR7YOSnhnX0Po5",
+          "rank": 19
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5mWQT8CLTa4mAQAJdFjHb1",
+          "rank": 20
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0Y6dVaC9DZtPNH4591M42W",
+          "rank": 21
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2h93pZq0e7k5yf4dywlkpM",
+          "rank": 22
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4Gso3d4CscCijv0lmajZWs",
+          "rank": 23
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6LEG9Ld1aLImEFEVHdWNSB",
+          "rank": 24
+        },
+        {
+          "date": "2026-12-12",
+          "id": "06eRdiCBgFUhiuFjei0eH2",
+          "rank": 25
+        },
+        {
+          "date": "2026-12-12",
+          "id": "17XXKfRBMCWvLrqGoNkJXm",
+          "rank": 26
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4tGnFjmjmMdZZh7NxWjNaw",
+          "rank": 27
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3DeHMjvYP73Pycy8va8RKY",
+          "rank": 28
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7tYKF4w9nC0nq9CsPZTHyP",
+          "rank": 29
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4gdMJYnopf2nEUcanAwstx",
+          "rank": 30
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0hEurMDQu99nJRq8pTxO14",
+          "rank": 31
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2LbjW13j6rNtFgYcPjR2ur",
+          "rank": 32
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7fhlWsdi6oTTxj8d3uYIAn",
+          "rank": 33
+        },
+        {
+          "date": "2026-12-12",
+          "id": "00FQb4jTyendYWaN8pK0wa",
+          "rank": 34
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2YZyLoL8N0Wb9xBt1NhZWg",
+          "rank": 35
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7uIbLdzzSEqnX0Pkrb56cR",
+          "rank": 36
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0iEtIxbK0KxaSlF7G42ZOp",
+          "rank": 37
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3zoceu8YD9dVjL4jaleJLg",
+          "rank": 38
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3mIj9lX2MWuHmhNCA7LSCW",
+          "rank": 39
+        },
+        {
+          "date": "2026-12-12",
+          "id": "59oBQlP5xoa5cfPkonNNnT",
+          "rank": 40
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7b6Ui7JVaBDEfZB9k6nHL0",
+          "rank": 41
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2tIP7SsRs7vjIcLrU85W8J",
+          "rank": 42
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6QoCrBHsojKnOrsGNfRcTN",
+          "rank": 43
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5c7JjKTazKNQubk2GjgbJT",
+          "rank": 44
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0qjWYusrckF9BpkvWaoKRO",
+          "rank": 45
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6MK5Z7OjpkcN6OFe6nh8pi",
+          "rank": 46
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1AbJ2cmwK400LSvdvBL5Jc",
+          "rank": 47
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4dpARuHxo51G3z768sgnrY",
+          "rank": 48
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2sSGPbdZJkaSE2AbcGOACx",
+          "rank": 49
+        },
+        {
+          "date": "2026-12-12",
           "id": "0xRXCcSX89eobfrshSVdyu",
           "rank": 50
         }
       ],
       "short_term": [
-        {
-          "date": "2026-10-12",
-          "id": "1Xyo4u8uXC1ZmMpatF05PJ",
-          "rank": 1
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6hIXwlI4wny3zYuB6cDBBk",
-          "rank": 2
-        },
-        {
-          "date": "2026-10-12",
-          "id": "05etL4pzWd6TSv1x5WrlG3",
-          "rank": 3
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2jku7tDXc6XoB6MO2hFuqg",
-          "rank": 4
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1QAJqy2dA3ihHBFIHRphZj",
-          "rank": 5
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3MZsBdqDrRTJihTHQrO6Dq",
-          "rank": 6
-        },
-        {
-          "date": "2026-10-12",
-          "id": "37LGjqM0je1KNrLRD3MZ47",
-          "rank": 7
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5INjqkS1o8h1imAzPqGZBb",
-          "rank": 8
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6LEG9Ld1aLImEFEVHdWNSB",
-          "rank": 9
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0wf0kncEWHLMGqYqXgZql8",
-          "rank": 10
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0hEurMDQu99nJRq8pTxO14",
-          "rank": 11
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6znPk9JRNmg6uyB6h8nJu3",
-          "rank": 12
-        },
-        {
-          "date": "2026-10-12",
-          "id": "77SW9BnxLY8rJ0RciFqkHh",
-          "rank": 13
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1wRPtKGflJrBx9BmLsSwlU",
-          "rank": 14
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3zoceu8YD9dVjL4jaleJLg",
-          "rank": 15
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0iEtIxbK0KxaSlF7G42ZOp",
-          "rank": 16
-        },
-        {
-          "date": "2026-10-12",
-          "id": "17XXKfRBMCWvLrqGoNkJXm",
-          "rank": 17
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2tIP7SsRs7vjIcLrU85W8J",
-          "rank": 18
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2h93pZq0e7k5yf4dywlkpM",
-          "rank": 19
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7b6Ui7JVaBDEfZB9k6nHL0",
-          "rank": 20
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3AA28KZvwAUcZuOKwyblJQ",
-          "rank": 21
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4NHQUGzhtTLFvgF5SZesLK",
-          "rank": 22
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6MK5Z7OjpkcN6OFe6nh8pi",
-          "rank": 23
-        },
-        {
-          "date": "2026-10-12",
-          "id": "47zz7sob9NUcODy0BTDvKx",
-          "rank": 24
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5cj0lLjcoR7YOSnhnX0Po5",
-          "rank": 25
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6yiZkjeldEjFFhIaXj3w77",
-          "rank": 26
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7fhlWsdi6oTTxj8d3uYIAn",
-          "rank": 27
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5mWQT8CLTa4mAQAJdFjHb1",
-          "rank": 28
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4Z8W4fKeB5YxbusRsdQVPb",
-          "rank": 29
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0qjWYusrckF9BpkvWaoKRO",
-          "rank": 30
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0dgJbQ0bKPyUXco8hEXN7X",
-          "rank": 31
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3DeHMjvYP73Pycy8va8RKY",
-          "rank": 32
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3mIj9lX2MWuHmhNCA7LSCW",
-          "rank": 33
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3tEw3hDETkxsewEVCd93Os",
-          "rank": 34
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0Y6dVaC9DZtPNH4591M42W",
-          "rank": 35
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1RyvyyTE3xzB2ZywiAwp0i",
-          "rank": 36
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1yevH7mkPMXeSTnA9SwHvq",
-          "rank": 37
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4G9NDjRyZFDlJKMRL8hx3S",
-          "rank": 38
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4Gso3d4CscCijv0lmajZWs",
-          "rank": 39
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4gdMJYnopf2nEUcanAwstx",
-          "rank": 40
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6xArchxfpOsC8rvclgSeAl",
-          "rank": 41
-        },
-        {
-          "date": "2026-10-12",
-          "id": "164Uj4eKjl6zTBKfJLFKKK",
-          "rank": 42
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1pS0qiLG23HMMLFwsQALKx",
-          "rank": 43
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2YZyLoL8N0Wb9xBt1NhZWg",
-          "rank": 44
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3Sz7ZnJQBIHsXLUSo0OQtM",
-          "rank": 45
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3ebS2RuCq8QeLyndUDmgB5",
-          "rank": 46
-        },
-        {
-          "date": "2026-10-12",
-          "id": "572qv57FCJcsiZcx5BXIVG",
-          "rank": 47
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6XwwFnewNgWp81MYMK8zLq",
-          "rank": 48
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7CajNmpbOovFoOoasH2HaY",
-          "rank": 49
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7tYKF4w9nC0nq9CsPZTHyP",
-          "rank": 50
-        },
         {
           "date": "2026-10-13",
           "id": "1Xyo4u8uXC1ZmMpatF05PJ",
@@ -42627,262 +42375,157 @@
           "date": "2026-12-11",
           "id": "20SrPfIAlnd1pEIl8LwDAN",
           "rank": 31
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1Xyo4u8uXC1ZmMpatF05PJ",
+          "rank": 1
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3MZsBdqDrRTJihTHQrO6Dq",
+          "rank": 2
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6hIXwlI4wny3zYuB6cDBBk",
+          "rank": 3
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3Sz7ZnJQBIHsXLUSo0OQtM",
+          "rank": 4
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4tGnFjmjmMdZZh7NxWjNaw",
+          "rank": 5
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2jku7tDXc6XoB6MO2hFuqg",
+          "rank": 6
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4Gso3d4CscCijv0lmajZWs",
+          "rank": 7
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6QoCrBHsojKnOrsGNfRcTN",
+          "rank": 8
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1QAJqy2dA3ihHBFIHRphZj",
+          "rank": 9
+        },
+        {
+          "date": "2026-12-12",
+          "id": "77SW9BnxLY8rJ0RciFqkHh",
+          "rank": 10
+        },
+        {
+          "date": "2026-12-12",
+          "id": "05etL4pzWd6TSv1x5WrlG3",
+          "rank": 11
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5INjqkS1o8h1imAzPqGZBb",
+          "rank": 12
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7pehDkTumHs6SoSs7ySICp",
+          "rank": 13
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7uMDnSZyUYNBPLhPMNuaM2",
+          "rank": 14
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4Z8W4fKeB5YxbusRsdQVPb",
+          "rank": 15
+        },
+        {
+          "date": "2026-12-12",
+          "id": "700c9Qz2z6HZKTumeliKAw",
+          "rank": 16
+        },
+        {
+          "date": "2026-12-12",
+          "id": "06O23tLg0or676h8EEzH7W",
+          "rank": 17
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2LbjW13j6rNtFgYcPjR2ur",
+          "rank": 18
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6LEG9Ld1aLImEFEVHdWNSB",
+          "rank": 19
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1EmdfupUQDpXOcb4Nj2mBH",
+          "rank": 20
+        },
+        {
+          "date": "2026-12-12",
+          "id": "37LGjqM0je1KNrLRD3MZ47",
+          "rank": 21
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3iGhlvzpXc0UHBQ7klAItX",
+          "rank": 22
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3rgl5maOkVyXSlgBTWxovp",
+          "rank": 23
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4yo30hqDal7O1uXgWjh7BV",
+          "rank": 24
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5mWQT8CLTa4mAQAJdFjHb1",
+          "rank": 25
+        },
+        {
+          "date": "2026-12-12",
+          "id": "68bqztJbjbjG36rYWZ0D5Y",
+          "rank": 26
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6gIqKYKRmltKfkTnxhMv8V",
+          "rank": 27
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1gR0gsQYfi6joyO1dlp76N",
+          "rank": 28
+        },
+        {
+          "date": "2026-12-12",
+          "id": "20SrPfIAlnd1pEIl8LwDAN",
+          "rank": 29
         }
       ]
     },
     "track": {
       "long_term": [
         {
-          "date": "2026-10-12",
-          "id": "2PpYJcgJN6PzozUv7rU669",
-          "rank": 1
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0X4YYZtZcvqNqYIpMd93IT",
-          "rank": 2
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4xF4ZBGPZKxECeDFrqSAG4",
-          "rank": 3
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1uvn7eP1I7mIKGvpsqDcoW",
-          "rank": 4
-        },
-        {
-          "date": "2026-10-12",
-          "id": "28pUgp8Cifsnwrv5Mvltyz",
-          "rank": 5
-        },
-        {
-          "date": "2026-10-12",
-          "id": "00RLNHc2jkEjUoCUlFgPVT",
-          "rank": 6
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2mlNgAeIBnL78ZriXgrRHz",
-          "rank": 7
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6JCkLyhLxufrb10cem9WA6",
-          "rank": 8
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6rY5FAWxCdAGllYEOZMbjW",
-          "rank": 9
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1A7qPfbcyRVEdcZiwTFhZI",
-          "rank": 10
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1XTijOjVgekZjRXwgJ2VSE",
-          "rank": 11
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7mDTvYD2ieE4Q28XFziMfJ",
-          "rank": 12
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1oAwsWBovWRIp7qLMGPIet",
-          "rank": 13
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4XTgFBxBHN6var1BzAgE1m",
-          "rank": 14
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0SCLsDJtC7DmOwks1tsszt",
-          "rank": 15
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7F2nEClWeQ3x5ycA5qtKOI",
-          "rank": 16
-        },
-        {
-          "date": "2026-10-12",
-          "id": "37s1WRi8s1rZysbjvBGrEd",
-          "rank": 17
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4sh8w9hWn04EWoCAeIRdQm",
-          "rank": 18
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5e0b9LgOfi3aJSKXFcOWRe",
-          "rank": 19
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3hB9lDLyAClYVZivMMl20N",
-          "rank": 20
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0JIMT9gzLIIz0esKLyjbKf",
-          "rank": 21
-        },
-        {
-          "date": "2026-10-12",
-          "id": "69KUKhBqyGvtO1jtJwZEcv",
-          "rank": 22
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3GUSidbQwd7xuvU6AQorRh",
-          "rank": 23
-        },
-        {
-          "date": "2026-10-12",
-          "id": "70tmdhbUPcVxIxCIpChscl",
-          "rank": 24
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5LrN7yUQAzvthd4QujgPFr",
-          "rank": 25
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5E02BgqYNN9VzafXrYP6Np",
-          "rank": 26
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0DTSnA1bcVI5niJzoyBPyZ",
-          "rank": 27
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2TQve4B4jpyUqvxDHzNZAu",
-          "rank": 28
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4UKjQODokAfEMaTgvTHbVX",
-          "rank": 29
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6JB0h4leDJ4Akabtu42Epd",
-          "rank": 30
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3VJpl4jrFSqY3Y6mAzqfux",
-          "rank": 31
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2OrucC3HEPmZpkaQ05Nx0V",
-          "rank": 32
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0qPoQiQIhgyMaP7X78hxri",
-          "rank": 33
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6RiiSy9GzSwiyDEJDiMuKe",
-          "rank": 34
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5rK4GDNiHYC3NUPV3ME4J4",
-          "rank": 35
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6mHTwIXqZtuQUF1fEkrhFB",
-          "rank": 36
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3hEfpBHxgieRLz4t3kLNEg",
-          "rank": 37
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0j3mqDTK4Z6lvrLzFCUUz6",
-          "rank": 38
-        },
-        {
-          "date": "2026-10-12",
-          "id": "40iDbkPRNNpACrwoCuyRtk",
-          "rank": 39
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4t9vB7wIKWE5jIhjcztmmd",
-          "rank": 40
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4ppTAJUbNXELZcoUaL90wo",
-          "rank": 41
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5TTGoX70AFrTvuEtqHK37S",
-          "rank": 42
-        },
-        {
-          "date": "2026-10-12",
-          "id": "75IQVo8hqI1iwVZyvkN2VT",
-          "rank": 43
-        },
-        {
-          "date": "2026-10-12",
-          "id": "29KwH2LEjfWEtiC2jCrLVw",
-          "rank": 44
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6MRD4fDXBbqa0xodmaFk8Q",
-          "rank": 45
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3p4hRhMcb6ch8OLtATMaLw",
-          "rank": 46
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1hlbywc8Jhl1FFqJxAMabE",
-          "rank": 47
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4QzZVJc6qPTtTkPem7qZRo",
-          "rank": 48
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5ZP8LfM7TezqoxF9yp6VzX",
-          "rank": 49
-        },
-        {
-          "date": "2026-10-12",
-          "id": "612zd3tyOwz52c7c67orZx",
-          "rank": 50
-        },
-        {
           "date": "2026-10-13",
           "id": "2PpYJcgJN6PzozUv7rU669",
           "rank": 1
@@ -57629,261 +57272,261 @@
         },
         {
           "date": "2026-12-11",
+          "id": "2nMeu6UenVvwUktBCpLMK9",
+          "rank": 50
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2PpYJcgJN6PzozUv7rU669",
+          "rank": 1
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4xF4ZBGPZKxECeDFrqSAG4",
+          "rank": 2
+        },
+        {
+          "date": "2026-12-12",
+          "id": "28pUgp8Cifsnwrv5Mvltyz",
+          "rank": 3
+        },
+        {
+          "date": "2026-12-12",
+          "id": "00RLNHc2jkEjUoCUlFgPVT",
+          "rank": 4
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2mlNgAeIBnL78ZriXgrRHz",
+          "rank": 5
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6rY5FAWxCdAGllYEOZMbjW",
+          "rank": 6
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1XTijOjVgekZjRXwgJ2VSE",
+          "rank": 7
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1A7qPfbcyRVEdcZiwTFhZI",
+          "rank": 8
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6JCkLyhLxufrb10cem9WA6",
+          "rank": 9
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1oAwsWBovWRIp7qLMGPIet",
+          "rank": 10
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7mDTvYD2ieE4Q28XFziMfJ",
+          "rank": 11
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0SCLsDJtC7DmOwks1tsszt",
+          "rank": 12
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7F2nEClWeQ3x5ycA5qtKOI",
+          "rank": 13
+        },
+        {
+          "date": "2026-12-12",
+          "id": "37s1WRi8s1rZysbjvBGrEd",
+          "rank": 14
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0JIMT9gzLIIz0esKLyjbKf",
+          "rank": 15
+        },
+        {
+          "date": "2026-12-12",
+          "id": "70tmdhbUPcVxIxCIpChscl",
+          "rank": 16
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3GUSidbQwd7xuvU6AQorRh",
+          "rank": 17
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4XTgFBxBHN6var1BzAgE1m",
+          "rank": 18
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5E02BgqYNN9VzafXrYP6Np",
+          "rank": 19
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3VJpl4jrFSqY3Y6mAzqfux",
+          "rank": 20
+        },
+        {
+          "date": "2026-12-12",
+          "id": "69KUKhBqyGvtO1jtJwZEcv",
+          "rank": 21
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4UKjQODokAfEMaTgvTHbVX",
+          "rank": 22
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0DTSnA1bcVI5niJzoyBPyZ",
+          "rank": 23
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6mHTwIXqZtuQUF1fEkrhFB",
+          "rank": 24
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2TQve4B4jpyUqvxDHzNZAu",
+          "rank": 25
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6JB0h4leDJ4Akabtu42Epd",
+          "rank": 26
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5rK4GDNiHYC3NUPV3ME4J4",
+          "rank": 27
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2OrucC3HEPmZpkaQ05Nx0V",
+          "rank": 28
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0qPoQiQIhgyMaP7X78hxri",
+          "rank": 29
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3hEfpBHxgieRLz4t3kLNEg",
+          "rank": 30
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0j3mqDTK4Z6lvrLzFCUUz6",
+          "rank": 31
+        },
+        {
+          "date": "2026-12-12",
+          "id": "40iDbkPRNNpACrwoCuyRtk",
+          "rank": 32
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1hlbywc8Jhl1FFqJxAMabE",
+          "rank": 33
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4ppTAJUbNXELZcoUaL90wo",
+          "rank": 34
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5TTGoX70AFrTvuEtqHK37S",
+          "rank": 35
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7oNZfE9wnu7SP55LwNSiKG",
+          "rank": 36
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6MRD4fDXBbqa0xodmaFk8Q",
+          "rank": 37
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4QzZVJc6qPTtTkPem7qZRo",
+          "rank": 38
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5ZP8LfM7TezqoxF9yp6VzX",
+          "rank": 39
+        },
+        {
+          "date": "2026-12-12",
+          "id": "65krtHkaYLPr0mEbjL61UP",
+          "rank": 40
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0NLm9bQG7ikL5k9x9TtYT7",
+          "rank": 41
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0oUBuOO4g9P4lREqfqR5nq",
+          "rank": 42
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0FVuyC9RP5MACjp4lgU3qZ",
+          "rank": 43
+        },
+        {
+          "date": "2026-12-12",
+          "id": "29KwH2LEjfWEtiC2jCrLVw",
+          "rank": 44
+        },
+        {
+          "date": "2026-12-12",
+          "id": "179mePAKYtgiS1uOYmd17P",
+          "rank": 45
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0vB4Vd6PtkJSEnWsmqATnZ",
+          "rank": 46
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1au2UduxcvHfa0fZS3Szci",
+          "rank": 47
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0tbar3AoobXRjfhlh7b95g",
+          "rank": 48
+        },
+        {
+          "date": "2026-12-12",
+          "id": "42D9aaKTLw47faFhRCQfHF",
+          "rank": 49
+        },
+        {
+          "date": "2026-12-12",
           "id": "2nMeu6UenVvwUktBCpLMK9",
           "rank": 50
         }
       ],
       "medium_term": [
-        {
-          "date": "2026-10-12",
-          "id": "0X4YYZtZcvqNqYIpMd93IT",
-          "rank": 1
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1uvn7eP1I7mIKGvpsqDcoW",
-          "rank": 2
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2mlNgAeIBnL78ZriXgrRHz",
-          "rank": 3
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2PpYJcgJN6PzozUv7rU669",
-          "rank": 4
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6rY5FAWxCdAGllYEOZMbjW",
-          "rank": 5
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3J44gxX4AcRApFyympWPIB",
-          "rank": 6
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4UKjQODokAfEMaTgvTHbVX",
-          "rank": 7
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3VJpl4jrFSqY3Y6mAzqfux",
-          "rank": 8
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1XTijOjVgekZjRXwgJ2VSE",
-          "rank": 9
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2TQve4B4jpyUqvxDHzNZAu",
-          "rank": 10
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3p4hRhMcb6ch8OLtATMaLw",
-          "rank": 11
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1hlbywc8Jhl1FFqJxAMabE",
-          "rank": 12
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5rK4GDNiHYC3NUPV3ME4J4",
-          "rank": 13
-        },
-        {
-          "date": "2026-10-12",
-          "id": "65krtHkaYLPr0mEbjL61UP",
-          "rank": 14
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0oUBuOO4g9P4lREqfqR5nq",
-          "rank": 15
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3iy2QuCtCzpWnR6tia39AB",
-          "rank": 16
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0H9rWqCXi7gv6kDO3N98ZU",
-          "rank": 17
-        },
-        {
-          "date": "2026-10-12",
-          "id": "06E5KyqnDTueEbdT22FFvM",
-          "rank": 18
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4eFV1LfWlYCVJnPTuSo3db",
-          "rank": 19
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0FVuyC9RP5MACjp4lgU3qZ",
-          "rank": 20
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6CKoWCWAqEVWVjpeoJXyNH",
-          "rank": 21
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0bxRSMz5WY1VuMmOhanE4b",
-          "rank": 22
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7mrrszs7ZOPEsJhg0q8jvD",
-          "rank": 23
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0JIMT9gzLIIz0esKLyjbKf",
-          "rank": 24
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1GDJhAiO9tqjMuDWFad0IF",
-          "rank": 25
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7LvHieZe4yPYpDRF0OPCmk",
-          "rank": 26
-        },
-        {
-          "date": "2026-10-12",
-          "id": "70YTBH8vOGJNMhy6186yFm",
-          "rank": 27
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4LxDdYU3x9tyDxy3CghqdC",
-          "rank": 28
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2xql0pid3EUwW38AsywxhV",
-          "rank": 29
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3hxIUxnT27p5WcmjGUXNwx",
-          "rank": 30
-        },
-        {
-          "date": "2026-10-12",
-          "id": "42D9aaKTLw47faFhRCQfHF",
-          "rank": 31
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7oNZfE9wnu7SP55LwNSiKG",
-          "rank": 32
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1uvyZBs4IZYRebHIB1747m",
-          "rank": 33
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0WiMJIxYYEex2AqhRqzV3u",
-          "rank": 34
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5hc71nKsUgtwQ3z52KEKQk",
-          "rank": 35
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1gVN2TuTQh2g9LE1wi6FTY",
-          "rank": 36
-        },
-        {
-          "date": "2026-10-12",
-          "id": "030OypEGdW6Nvo1KDWa0Bt",
-          "rank": 37
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7npPPrZEDmeHMk6mxvIeFa",
-          "rank": 38
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5Z8Dj3LtbyCMiwE86rhg2f",
-          "rank": 39
-        },
-        {
-          "date": "2026-10-12",
-          "id": "2hsaWsa0VNx1ug3uotwMvP",
-          "rank": 40
-        },
-        {
-          "date": "2026-10-12",
-          "id": "4Bsf8Pzli5MQv9zLF9KXqc",
-          "rank": 41
-        },
-        {
-          "date": "2026-10-12",
-          "id": "6JB0h4leDJ4Akabtu42Epd",
-          "rank": 42
-        },
-        {
-          "date": "2026-10-12",
-          "id": "40gvh6jP5qxMJuMmF9lG9A",
-          "rank": 43
-        },
-        {
-          "date": "2026-10-12",
-          "id": "16zzrcKYGDkaGNeSjIMa6O",
-          "rank": 44
-        },
-        {
-          "date": "2026-10-12",
-          "id": "00WLowvlN5cjkYpQV6pjo4",
-          "rank": 45
-        },
-        {
-          "date": "2026-10-12",
-          "id": "3AWDeHLc88XogCaCnZQLVI",
-          "rank": 46
-        },
-        {
-          "date": "2026-10-12",
-          "id": "7JEzAlwHhCD2M1cYE6BeqJ",
-          "rank": 47
-        },
-        {
-          "date": "2026-10-12",
-          "id": "0ZGfGStyu8s02fzpmmOF2l",
-          "rank": 48
-        },
-        {
-          "date": "2026-10-12",
-          "id": "5hjhaH0vwtpftiLtF3veZp",
-          "rank": 49
-        },
-        {
-          "date": "2026-10-12",
-          "id": "1KIJclzEbNhSVw8tiHPWwE",
-          "rank": 50
-        },
         {
           "date": "2026-10-13",
           "id": "0X4YYZtZcvqNqYIpMd93IT",
@@ -72633,259 +72276,259 @@
           "date": "2026-12-11",
           "id": "4qW3BbQAwZsrnu8a3ZRdyT",
           "rank": 50
-        }
-      ],
-      "short_term": [
+        },
         {
-          "date": "2026-10-12",
-          "id": "1uvn7eP1I7mIKGvpsqDcoW",
+          "date": "2026-12-12",
+          "id": "3VJpl4jrFSqY3Y6mAzqfux",
           "rank": 1
         },
         {
-          "date": "2026-10-12",
-          "id": "7LvHieZe4yPYpDRF0OPCmk",
+          "date": "2026-12-12",
+          "id": "4UKjQODokAfEMaTgvTHbVX",
           "rank": 2
         },
         {
-          "date": "2026-10-12",
-          "id": "3hxIUxnT27p5WcmjGUXNwx",
+          "date": "2026-12-12",
+          "id": "2mlNgAeIBnL78ZriXgrRHz",
           "rank": 3
         },
         {
-          "date": "2026-10-12",
-          "id": "4LxDdYU3x9tyDxy3CghqdC",
+          "date": "2026-12-12",
+          "id": "7mDTvYD2ieE4Q28XFziMfJ",
           "rank": 4
         },
         {
-          "date": "2026-10-12",
-          "id": "2mlNgAeIBnL78ZriXgrRHz",
+          "date": "2026-12-12",
+          "id": "5rK4GDNiHYC3NUPV3ME4J4",
           "rank": 5
         },
         {
-          "date": "2026-10-12",
-          "id": "3gQSWGaCoaxONqXitmn7GX",
+          "date": "2026-12-12",
+          "id": "1XTijOjVgekZjRXwgJ2VSE",
           "rank": 6
         },
         {
-          "date": "2026-10-12",
-          "id": "4DPx5423HjiwbHZ7WEBN2t",
+          "date": "2026-12-12",
+          "id": "42D9aaKTLw47faFhRCQfHF",
           "rank": 7
         },
         {
-          "date": "2026-10-12",
-          "id": "0bxRSMz5WY1VuMmOhanE4b",
+          "date": "2026-12-12",
+          "id": "1gCpf5jhAqegPJeXG0BCn5",
           "rank": 8
         },
         {
-          "date": "2026-10-12",
-          "id": "1Snko28yJOihcRVXs9dAo9",
+          "date": "2026-12-12",
+          "id": "5MCbGWnNLLjoHpbDO3BOgi",
           "rank": 9
         },
         {
-          "date": "2026-10-12",
-          "id": "6CKoWCWAqEVWVjpeoJXyNH",
+          "date": "2026-12-12",
+          "id": "7LPGJhkRDEW6KopWhD8DbX",
           "rank": 10
         },
         {
-          "date": "2026-10-12",
-          "id": "5hc71nKsUgtwQ3z52KEKQk",
+          "date": "2026-12-12",
+          "id": "7LvHieZe4yPYpDRF0OPCmk",
           "rank": 11
         },
         {
-          "date": "2026-10-12",
-          "id": "161dJFOgyuYcgKg0AzYuAh",
+          "date": "2026-12-12",
+          "id": "0oUBuOO4g9P4lREqfqR5nq",
           "rank": 12
         },
         {
-          "date": "2026-10-12",
-          "id": "3VJpl4jrFSqY3Y6mAzqfux",
+          "date": "2026-12-12",
+          "id": "6CKoWCWAqEVWVjpeoJXyNH",
           "rank": 13
         },
         {
-          "date": "2026-10-12",
-          "id": "1uvyZBs4IZYRebHIB1747m",
+          "date": "2026-12-12",
+          "id": "4LxDdYU3x9tyDxy3CghqdC",
           "rank": 14
         },
         {
-          "date": "2026-10-12",
-          "id": "7LPGJhkRDEW6KopWhD8DbX",
+          "date": "2026-12-12",
+          "id": "6rY5FAWxCdAGllYEOZMbjW",
           "rank": 15
         },
         {
-          "date": "2026-10-12",
-          "id": "5PetOhEX9N0oyBB0Keqobv",
+          "date": "2026-12-12",
+          "id": "0bxRSMz5WY1VuMmOhanE4b",
           "rank": 16
         },
         {
-          "date": "2026-10-12",
-          "id": "4YWKbpls9OcdXAsTRd7ERR",
+          "date": "2026-12-12",
+          "id": "0WiMJIxYYEex2AqhRqzV3u",
           "rank": 17
         },
         {
-          "date": "2026-10-12",
-          "id": "1hlbywc8Jhl1FFqJxAMabE",
+          "date": "2026-12-12",
+          "id": "3hxIUxnT27p5WcmjGUXNwx",
           "rank": 18
         },
         {
-          "date": "2026-10-12",
-          "id": "2Y04ZSRKADiBdKHLaF1RtG",
+          "date": "2026-12-12",
+          "id": "2xql0pid3EUwW38AsywxhV",
           "rank": 19
         },
         {
-          "date": "2026-10-12",
-          "id": "6JB0h4leDJ4Akabtu42Epd",
+          "date": "2026-12-12",
+          "id": "7oNZfE9wnu7SP55LwNSiKG",
           "rank": 20
         },
         {
-          "date": "2026-10-12",
-          "id": "70YTBH8vOGJNMhy6186yFm",
+          "date": "2026-12-12",
+          "id": "1hlbywc8Jhl1FFqJxAMabE",
           "rank": 21
         },
         {
-          "date": "2026-10-12",
-          "id": "2v0AG62ZHtD3I4YmTb3WYM",
+          "date": "2026-12-12",
+          "id": "4Bsf8Pzli5MQv9zLF9KXqc",
           "rank": 22
         },
         {
-          "date": "2026-10-12",
-          "id": "0X4YYZtZcvqNqYIpMd93IT",
+          "date": "2026-12-12",
+          "id": "0JpcVTQz4Pgmplp9sxJnnB",
           "rank": 23
         },
         {
-          "date": "2026-10-12",
-          "id": "7oNZfE9wnu7SP55LwNSiKG",
+          "date": "2026-12-12",
+          "id": "1Snko28yJOihcRVXs9dAo9",
           "rank": 24
         },
         {
-          "date": "2026-10-12",
-          "id": "1XTijOjVgekZjRXwgJ2VSE",
+          "date": "2026-12-12",
+          "id": "70YTBH8vOGJNMhy6186yFm",
           "rank": 25
         },
         {
-          "date": "2026-10-12",
-          "id": "5LmvjYl6SZsea5QGdm4aN7",
+          "date": "2026-12-12",
+          "id": "3J44gxX4AcRApFyympWPIB",
           "rank": 26
         },
         {
-          "date": "2026-10-12",
-          "id": "40gvh6jP5qxMJuMmF9lG9A",
+          "date": "2026-12-12",
+          "id": "3iy2QuCtCzpWnR6tia39AB",
           "rank": 27
         },
         {
-          "date": "2026-10-12",
-          "id": "0WiMJIxYYEex2AqhRqzV3u",
+          "date": "2026-12-12",
+          "id": "1uvyZBs4IZYRebHIB1747m",
           "rank": 28
         },
         {
-          "date": "2026-10-12",
-          "id": "0xIuPDzJSnJywALez8dwKR",
+          "date": "2026-12-12",
+          "id": "2TQve4B4jpyUqvxDHzNZAu",
           "rank": 29
         },
         {
-          "date": "2026-10-12",
-          "id": "2u0CelO5c81XS7z3dGpHbS",
+          "date": "2026-12-12",
+          "id": "5hc71nKsUgtwQ3z52KEKQk",
           "rank": 30
         },
         {
-          "date": "2026-10-12",
-          "id": "4UKjQODokAfEMaTgvTHbVX",
+          "date": "2026-12-12",
+          "id": "593knnQN4REEshx8th9zgK",
           "rank": 31
         },
         {
-          "date": "2026-10-12",
-          "id": "65krtHkaYLPr0mEbjL61UP",
+          "date": "2026-12-12",
+          "id": "3bQsp4Vr9Rg4fNCx6HPOgX",
           "rank": 32
         },
         {
-          "date": "2026-10-12",
-          "id": "0H9rWqCXi7gv6kDO3N98ZU",
+          "date": "2026-12-12",
+          "id": "3J31Ng3dKKJ6sEHDtV9hSp",
           "rank": 33
         },
         {
-          "date": "2026-10-12",
-          "id": "2LMkwUfqC6S6s6qDVlEuzV",
+          "date": "2026-12-12",
+          "id": "1GDJhAiO9tqjMuDWFad0IF",
           "rank": 34
         },
         {
-          "date": "2026-10-12",
-          "id": "5hM5arv9KDbCHS0k9uqwjr",
+          "date": "2026-12-12",
+          "id": "3AWDeHLc88XogCaCnZQLVI",
           "rank": 35
         },
         {
-          "date": "2026-10-12",
-          "id": "7bxaFZ1O3cHkgLKMsdC3xR",
+          "date": "2026-12-12",
+          "id": "5Z8Dj3LtbyCMiwE86rhg2f",
           "rank": 36
         },
         {
-          "date": "2026-10-12",
-          "id": "7drgfsb1o3LPQQc5tHZW8O",
+          "date": "2026-12-12",
+          "id": "2Y04ZSRKADiBdKHLaF1RtG",
           "rank": 37
         },
         {
-          "date": "2026-10-12",
-          "id": "4gh0ZnHzaTMT1sDga7Ek0N",
+          "date": "2026-12-12",
+          "id": "40gvh6jP5qxMJuMmF9lG9A",
           "rank": 38
         },
         {
-          "date": "2026-10-12",
-          "id": "3jv9Mt5gKA8rwXoELAfKex",
+          "date": "2026-12-12",
+          "id": "0NA5xAtDra50d0Lfs2uvoh",
           "rank": 39
         },
         {
-          "date": "2026-10-12",
-          "id": "1GDJhAiO9tqjMuDWFad0IF",
+          "date": "2026-12-12",
+          "id": "0ZGfGStyu8s02fzpmmOF2l",
           "rank": 40
         },
         {
-          "date": "2026-10-12",
-          "id": "3AWDeHLc88XogCaCnZQLVI",
+          "date": "2026-12-12",
+          "id": "7npPPrZEDmeHMk6mxvIeFa",
           "rank": 41
         },
         {
-          "date": "2026-10-12",
-          "id": "6rY5FAWxCdAGllYEOZMbjW",
+          "date": "2026-12-12",
+          "id": "2lX53kXvYnvpV8Vqfe4S7s",
           "rank": 42
         },
         {
-          "date": "2026-10-12",
-          "id": "7mrrszs7ZOPEsJhg0q8jvD",
+          "date": "2026-12-12",
+          "id": "4iZ4pt7kvcaH6Yo8UoZ4s2",
           "rank": 43
         },
         {
-          "date": "2026-10-12",
-          "id": "0NA5xAtDra50d0Lfs2uvoh",
+          "date": "2026-12-12",
+          "id": "16zzrcKYGDkaGNeSjIMa6O",
           "rank": 44
         },
         {
-          "date": "2026-10-12",
-          "id": "4qW3BbQAwZsrnu8a3ZRdyT",
+          "date": "2026-12-12",
+          "id": "2SLwbpExuoBDZBpjfefCtV",
           "rank": 45
         },
         {
-          "date": "2026-10-12",
-          "id": "0ZGfGStyu8s02fzpmmOF2l",
+          "date": "2026-12-12",
+          "id": "7JEzAlwHhCD2M1cYE6BeqJ",
           "rank": 46
         },
         {
-          "date": "2026-10-12",
-          "id": "2ZzZ2qwZBWlDKs420hhloc",
+          "date": "2026-12-12",
+          "id": "5djDS1hmXg3kY7oOzErQBz",
           "rank": 47
         },
         {
-          "date": "2026-10-12",
-          "id": "5CQ30WqJwcep0pYcV4AMNc",
+          "date": "2026-12-12",
+          "id": "2PpYJcgJN6PzozUv7rU669",
           "rank": 48
         },
         {
-          "date": "2026-10-12",
-          "id": "3p4hRhMcb6ch8OLtATMaLw",
+          "date": "2026-12-12",
+          "id": "6JB0h4leDJ4Akabtu42Epd",
           "rank": 49
         },
         {
-          "date": "2026-10-12",
-          "id": "0luw44Of3IgnW2CHRnW2f7",
+          "date": "2026-12-12",
+          "id": "4qW3BbQAwZsrnu8a3ZRdyT",
           "rank": 50
-        },
+        }
+      ],
+      "short_term": [
         {
           "date": "2026-10-13",
           "id": "1uvn7eP1I7mIKGvpsqDcoW",
@@ -87635,13 +87278,263 @@
           "date": "2026-12-11",
           "id": "6CKoWCWAqEVWVjpeoJXyNH",
           "rank": 50
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1gCpf5jhAqegPJeXG0BCn5",
+          "rank": 1
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0JpcVTQz4Pgmplp9sxJnnB",
+          "rank": 2
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3bQsp4Vr9Rg4fNCx6HPOgX",
+          "rank": 3
+        },
+        {
+          "date": "2026-12-12",
+          "id": "593knnQN4REEshx8th9zgK",
+          "rank": 4
+        },
+        {
+          "date": "2026-12-12",
+          "id": "42D9aaKTLw47faFhRCQfHF",
+          "rank": 5
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2lX53kXvYnvpV8Vqfe4S7s",
+          "rank": 6
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2SLwbpExuoBDZBpjfefCtV",
+          "rank": 7
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4D8eFUu6Hvulrq6CGqGaLR",
+          "rank": 8
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5MCbGWnNLLjoHpbDO3BOgi",
+          "rank": 9
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0pqGjnvS5HX3PpvMaepx3Q",
+          "rank": 10
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6QdnKD1zwEgyOWtkrdzlOF",
+          "rank": 11
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2Y04ZSRKADiBdKHLaF1RtG",
+          "rank": 12
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4HCOHRCSQelz2GPX8iTamO",
+          "rank": 13
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6rY5FAWxCdAGllYEOZMbjW",
+          "rank": 14
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3J31Ng3dKKJ6sEHDtV9hSp",
+          "rank": 15
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2KSPGgMz3fdWRGSiinMSSh",
+          "rank": 16
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5XseQZ9TGr06Rv1Ye6wCu0",
+          "rank": 17
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2PLOCIYlFr8XxNsz0Lgs4l",
+          "rank": 18
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4XTgFBxBHN6var1BzAgE1m",
+          "rank": 19
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7b9FXvaDafdfqKuoq9ai5Q",
+          "rank": 20
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3azJifCSqg9fRij2yKIbWz",
+          "rank": 21
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5BKKKNwrebowaMoUdBaNby",
+          "rank": 22
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6mHTwIXqZtuQUF1fEkrhFB",
+          "rank": 23
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7oNZfE9wnu7SP55LwNSiKG",
+          "rank": 24
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5djDS1hmXg3kY7oOzErQBz",
+          "rank": 25
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7LPGJhkRDEW6KopWhD8DbX",
+          "rank": 26
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0WiMJIxYYEex2AqhRqzV3u",
+          "rank": 27
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5ThyDv6aRVU8AH4vXQNldF",
+          "rank": 28
+        },
+        {
+          "date": "2026-12-12",
+          "id": "63jg7ztugadfkbqWu9ChuN",
+          "rank": 29
+        },
+        {
+          "date": "2026-12-12",
+          "id": "7LvHieZe4yPYpDRF0OPCmk",
+          "rank": 30
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1XTijOjVgekZjRXwgJ2VSE",
+          "rank": 31
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3VJpl4jrFSqY3Y6mAzqfux",
+          "rank": 32
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4UKjQODokAfEMaTgvTHbVX",
+          "rank": 33
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5rpCUsEfBLIumvrxrahnKF",
+          "rank": 34
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1hlbywc8Jhl1FFqJxAMabE",
+          "rank": 35
+        },
+        {
+          "date": "2026-12-12",
+          "id": "11f2eYD4HbhibztNRczhEH",
+          "rank": 36
+        },
+        {
+          "date": "2026-12-12",
+          "id": "1Snko28yJOihcRVXs9dAo9",
+          "rank": 37
+        },
+        {
+          "date": "2026-12-12",
+          "id": "70tmdhbUPcVxIxCIpChscl",
+          "rank": 38
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0mL82sxCRjrs3br407IdJh",
+          "rank": 39
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0snQkGI5qnAmohLE7jTsTn",
+          "rank": 40
+        },
+        {
+          "date": "2026-12-12",
+          "id": "5LmvjYl6SZsea5QGdm4aN7",
+          "rank": 41
+        },
+        {
+          "date": "2026-12-12",
+          "id": "0ZGfGStyu8s02fzpmmOF2l",
+          "rank": 42
+        },
+        {
+          "date": "2026-12-12",
+          "id": "720cFmiRJj0brle3kQ7nHH",
+          "rank": 43
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2fuYa3Lx06QQJAm0MjztKr",
+          "rank": 44
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2y8mkajKikV5S1PRCMQ5WL",
+          "rank": 45
+        },
+        {
+          "date": "2026-12-12",
+          "id": "3iy2QuCtCzpWnR6tia39AB",
+          "rank": 46
+        },
+        {
+          "date": "2026-12-12",
+          "id": "6xWIuPEnPIODp4dCRsAd5I",
+          "rank": 47
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4xbN7giFhdGbSQTPyG178F",
+          "rank": 48
+        },
+        {
+          "date": "2026-12-12",
+          "id": "2qpacEyFxmbxCpIEqZkqvC",
+          "rank": 49
+        },
+        {
+          "date": "2026-12-12",
+          "id": "4QTuyRQshEZYurtIDfE6g0",
+          "rank": 50
         }
       ]
     }
   },
   "release_profile": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "decades": [
         {
           "count": 3,
@@ -87677,7 +87570,7 @@
       "time_range": "long_term"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "decades": [
         {
           "count": 1,
@@ -87713,10 +87606,10 @@
       "time_range": "medium_term"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "decades": [
         {
-          "count": 2,
+          "count": 1,
           "decade": 1990
         },
         {
@@ -87728,14 +87621,14 @@
           "decade": 2010
         },
         {
-          "count": 37,
+          "count": 38,
           "decade": 2020
         }
       ],
       "measured": 50,
-      "median_year": 2023,
+      "median_year": 2024,
       "newest": 2026,
-      "oldest": 1993,
+      "oldest": 1997,
       "recent_share": 0.4,
       "recent_since": 2025,
       "time_range": "short_term"
@@ -87831,7 +87724,8 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "survival": {
     "available": true,
@@ -88191,9 +88085,13 @@
       {
         "fraction": 0.29545454545454547,
         "week": 12
+      },
+      {
+        "fraction": 0.2727272727272727,
+        "week": 13
       }
     ],
-    "weeks_have": 12,
+    "weeks_have": 13,
     "weeks_needed": 8
   }
 }
