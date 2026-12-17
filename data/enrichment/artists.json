@@ -2014,5 +2014,15 @@
     "mbid": "94c4459d-4c35-4bc6-8bca-c75107515c1c",
     "name": "Kenya Grace",
     "status": "ok"
+  },
+  "7zZQMes4cGDMDQRzLI2Ot9": {
+    "deezer_fans": null,
+    "deezer_id": null,
+    "fetched_at": "2026-12-17T12:14:20Z",
+    "genres": [],
+    "lookup_version": 2,
+    "mbid": null,
+    "name": "gloomhush",
+    "status": "not_found"
   }
 }
