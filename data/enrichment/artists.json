@@ -168,7 +168,7 @@
   "0eJZnvOfks7OleQxORVuF7": {
     "deezer_fans": null,
     "deezer_id": null,
-    "fetched_at": "2026-11-27T15:58:37Z",
+    "fetched_at": "2026-12-29T14:24:57Z",
     "genres": [],
     "lookup_version": 2,
     "mbid": null,
@@ -248,7 +248,7 @@
   "0qjWYusrckF9BpkvWaoKRO": {
     "deezer_fans": null,
     "deezer_id": null,
-    "fetched_at": "2026-11-27T15:58:37Z",
+    "fetched_at": "2026-12-29T14:24:57Z",
     "genres": [],
     "lookup_version": 2,
     "mbid": null,
@@ -604,7 +604,7 @@
   "2ElQWsoSpwUhYFFdFuHqse": {
     "deezer_fans": null,
     "deezer_id": null,
-    "fetched_at": "2026-11-27T15:58:37Z",
+    "fetched_at": "2026-12-29T14:24:57Z",
     "genres": [],
     "lookup_version": 2,
     "mbid": null,
@@ -651,7 +651,7 @@
   "2b9qemp1Y8NuEbY4RMYHY1": {
     "deezer_fans": null,
     "deezer_id": null,
-    "fetched_at": "2026-11-27T15:58:37Z",
+    "fetched_at": "2026-12-29T14:24:57Z",
     "genres": [],
     "lookup_version": 2,
     "mbid": null,
@@ -941,7 +941,7 @@
   "3hWCBAZoHjCoAXPjejhCwr": {
     "deezer_fans": null,
     "deezer_id": null,
-    "fetched_at": "2026-11-27T15:58:37Z",
+    "fetched_at": "2026-12-29T14:24:57Z",
     "genres": [],
     "lookup_version": 2,
     "mbid": null,
@@ -1487,7 +1487,7 @@
   "5ThqNILsplOvwjj9kx0Hnt": {
     "deezer_fans": null,
     "deezer_id": null,
-    "fetched_at": "2026-11-27T15:58:37Z",
+    "fetched_at": "2026-12-29T14:24:57Z",
     "genres": [],
     "lookup_version": 2,
     "mbid": null,
@@ -1803,6 +1803,16 @@
     "mbid": null,
     "name": "Chien Do",
     "status": "not_found"
+  },
+  "72beYOeW2sb2yfcS4JsRvb": {
+    "deezer_fans": 3207,
+    "deezer_id": "5511765",
+    "fetched_at": "2026-12-29T14:24:57Z",
+    "genres": [],
+    "lookup_version": 2,
+    "mbid": "005b1c3f-6606-4aa6-aca9-fee2dbaf62eb",
+    "name": "Ritviz",
+    "status": "ok"
   },
   "77SW9BnxLY8rJ0RciFqkHh": {
     "deezer_fans": 1670095,
