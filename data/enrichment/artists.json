@@ -1003,6 +1003,16 @@
     "name": "Videoclub",
     "status": "ok"
   },
+  "3scNK8e4mqnP6Rb8a3lwZY": {
+    "deezer_fans": 1011,
+    "deezer_id": "9457144",
+    "fetched_at": "2026-12-30T13:31:51Z",
+    "genres": [],
+    "lookup_version": 2,
+    "mbid": "ff077b6f-6a6e-4e9b-a65c-f699c706ee6f",
+    "name": "Maanu",
+    "status": "ok"
+  },
   "3tEw3hDETkxsewEVCd93Os": {
     "deezer_fans": null,
     "deezer_id": null,
@@ -1640,6 +1650,17 @@
     "mbid": "ed29f721-0d40-4a90-9f25-a91c2ccccd5e",
     "name": "AP Dhillon",
     "status": "ok"
+  },
+  "6M2wZ9GZgrQXHCFfjv46we": {
+    "deezer_fans": null,
+    "deezer_id": null,
+    "fetched_at": "2026-12-30T13:31:51Z",
+    "genres": [],
+    "lookup_version": 2,
+    "mbid": null,
+    "name": "Dua Lipa",
+    "reason": "MusicBrainz artist lookup 503",
+    "status": "error"
   },
   "6MK5Z7OjpkcN6OFe6nh8pi": {
     "deezer_fans": 984,
